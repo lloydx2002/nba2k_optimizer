@@ -1,8 +1,7 @@
 <script lang="ts">
 	import { formatFeetInches } from '$lib/core/units';
 	import { getBreakerEfficiencyNote, getCapBreakerPointsForBase } from '$lib/core/rules';
-	import type { Build, GameData, Position } from '$lib/core/types';
-
+	import { isArchetypeEligible } from '$lib/core/archetypes';
 	interface Props {
 		build: Build;
 		data: GameData;
@@ -14,6 +13,9 @@
 	let { build, data, attributePointsSpent, ovr, update }: Props = $props();
 
 	const pos = $derived(data.positions[build.identity.position]);
+	const selectedArchetype = $derived(data.archetypes.find((a) => a.id === build.archetypeId));
+	const eligibleArchetypes = $derived(() => data.archetypes.filter((a) => isArchetypeEligible(a, build)));
+	const selectedArchetypeIsEligible = $derived(() => selectedArchetype ? isArchetypeEligible(selectedArchetype, build) : true);
 
 	// Local selected spec — updates immediately on click AND stays in sync with incoming build prop
 	let selectedSpecId = $state<string | null>(build.capBreakers.specializationIds[0] ?? null);
@@ -195,19 +197,18 @@
 					value={build.archetypeId}
 					onchange={(e) => setArchetype((e.target as HTMLSelectElement).value)}
 				>
-					{#each data.archetypes as a}
-						<option value={a.id}>{a.label}</option>
-					{/each}
-				</select>
-			</label>
+						{#if selectedArchetype && !selectedArchetypeIsEligible}
+							<option value={selectedArchetype.id}>{selectedArchetype.label} (current, not eligible)</option>
+						{/if}
+						{#each eligibleArchetypes as a}
+							<option value={a.id}>{a.label}</option>
+						{/each}
+					</select>
+				</label>
 
-			<!-- Specialization: single-select radio group -->
-			<div class="flex items-center gap-1.5">
-				<span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Spec</span>
-				{#each data.capBreakers.specializationBreakers as breaker}
-					<!-- svelte-ignore a11y_mouse_events_have_key_events -->
-					<button
-						class="rounded px-2 py-0.5 text-xs font-bold transition-all
+				{#if selectedArchetype && !selectedArchetypeIsEligible}
+					<p class="text-[10px] text-amber-300">Current archetype is not eligible for your selected position and body measurements. Adjust your physicals or choose a different archetype.</p>
+				{/if}
 							{selectedSpecId === breaker.id
 								? 'bg-indigo-600 text-white ring-1 ring-indigo-400/60'
 								: 'bg-zinc-800 text-zinc-500 hover:bg-zinc-700 hover:text-zinc-200'}"

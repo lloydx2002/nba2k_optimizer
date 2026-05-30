@@ -36,6 +36,33 @@ function mapAttributes(obj) {
   return out;
 }
 
+function mapPhysicalConstraints(raw) {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const result = {};
+  if (typeof raw.min_height_inches === 'number') result.minHeightInches = raw.min_height_inches;
+  if (typeof raw.max_height_inches === 'number') result.maxHeightInches = raw.max_height_inches;
+  if (typeof raw.min_weight_lbs === 'number') result.minWeightLbs = raw.min_weight_lbs;
+  if (typeof raw.max_weight_lbs === 'number') result.maxWeightLbs = raw.max_weight_lbs;
+  if (typeof raw.min_wingspan_inches === 'number') result.minWingspanInches = raw.min_wingspan_inches;
+  if (raw.max_wingspan_inches !== undefined) result.maxWingspanInches = raw.max_wingspan_inches;
+  return Object.keys(result).length ? result : undefined;
+}
+
+function mapCapBreakerRecommendations(raw) {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const targetAttributes = Array.isArray(raw.target_attributes)
+    ? raw.target_attributes.filter((item) => typeof item === 'string').map((id) => ATTR_MAP[id] ?? id)
+    : [];
+  if (targetAttributes.length === 0 || typeof raw.allocation_points !== 'number' || typeof raw.rationale !== 'string') {
+    return undefined;
+  }
+  return {
+    targetAttributes,
+    allocationPoints: raw.allocation_points,
+    rationale: raw.rationale
+  };
+}
+
 function slugify(s) {
   return String(s || '')
     .toLowerCase()
@@ -68,21 +95,46 @@ async function main() {
 
   for (const ext of external.archetypes || []) {
     const id = ext.id || slugify(ext.display_name || ext.label || 'arch');
-    if (existingIds.has(id)) {
-      console.warn('Skipping existing archetype id:', id);
-      continue;
-    }
-
     const defaultAttributes = mapAttributes(ext.optimal_attributes || ext.defaultAttributes || {});
-    // Use provided caps if present, otherwise reuse defaultAttributes as caps
     const caps = mapAttributes(ext.caps || ext.optimal_attributes || {});
+    const eligiblePositions = Array.isArray(ext.eligible_positions)
+      ? ext.eligible_positions.filter((p) => typeof p === 'string')
+      : undefined;
+    const physicalConstraints = mapPhysicalConstraints(ext.physical_constraints);
+    const capBreakerRecommendations = mapCapBreakerRecommendations(ext.cap_breaker_recommendations);
 
     const archetype = {
       id,
       label: ext.display_name || ext.label || id,
       defaultAttributes,
-      caps
+      caps,
+      ...(eligiblePositions ? { eligiblePositions } : {}),
+      ...(physicalConstraints ? { physicalConstraints } : {}),
+      ...(capBreakerRecommendations ? { capBreakerRecommendations } : {})
     };
+
+    const existing = appData.archetypes.find((a) => a.id === id);
+    if (existing) {
+      let updated = false;
+      if (!existing.eligiblePositions && archetype.eligiblePositions) {
+        existing.eligiblePositions = archetype.eligiblePositions;
+        updated = true;
+      }
+      if (!existing.physicalConstraints && archetype.physicalConstraints) {
+        existing.physicalConstraints = archetype.physicalConstraints;
+        updated = true;
+      }
+      if (!existing.capBreakerRecommendations && archetype.capBreakerRecommendations) {
+        existing.capBreakerRecommendations = archetype.capBreakerRecommendations;
+        updated = true;
+      }
+      if (updated) {
+        added++;
+      } else {
+        console.warn('Skipping existing archetype id (already up to date):', id);
+      }
+      continue;
+    }
 
     appData.archetypes.push(archetype);
     existingIds.add(id);

@@ -689,6 +689,26 @@
         "strength": 50,
         "vertical": 65,
         "stamina": 95
+      },
+      "eligiblePositions": [
+        "PG",
+        "SG",
+        "SF"
+      ],
+      "physicalConstraints": {
+        "minHeightInches": 72,
+        "maxHeightInches": 78,
+        "minWeightLbs": 175,
+        "maxWeightLbs": 215,
+        "maxWingspanInches": "height + 4"
+      },
+      "capBreakerRecommendations": {
+        "targetAttributes": [
+          "threePt",
+          "ballHandle"
+        ],
+        "allocationPoints": 5,
+        "rationale": "Bypasses the physical height-slider penalty block, unlocking HOF shooting and playmaking badges early without taxing defense."
       }
     },
     {
@@ -741,6 +761,25 @@
         "strength": 82,
         "vertical": 75,
         "stamina": 99
+      },
+      "eligiblePositions": [
+        "SG",
+        "SF"
+      ],
+      "physicalConstraints": {
+        "minHeightInches": 77,
+        "maxHeightInches": 81,
+        "minWeightLbs": 195,
+        "maxWeightLbs": 230,
+        "maxWingspanInches": "height + 6"
+      },
+      "capBreakerRecommendations": {
+        "targetAttributes": [
+          "perimeterDefense",
+          "strength"
+        ],
+        "allocationPoints": 5,
+        "rationale": "Pushes 92 perimeter defense to 97 to secure Legend tier defensive badges while maxing out raw bump-mechanics metrics."
       }
     },
     {
@@ -793,6 +832,25 @@
         "strength": 95,
         "vertical": 80,
         "stamina": 95
+      },
+      "eligiblePositions": [
+        "PF",
+        "C"
+      ],
+      "physicalConstraints": {
+        "minHeightInches": 82,
+        "maxHeightInches": 88,
+        "minWeightLbs": 235,
+        "maxWeightLbs": 275,
+        "maxWingspanInches": "height + 6"
+      },
+      "capBreakerRecommendations": {
+        "targetAttributes": [
+          "defRebound",
+          "strength"
+        ],
+        "allocationPoints": 5,
+        "rationale": "Elevates defensive rebounding from 94 to 99, maximizing Legend-tier spatial positioning multipliers during box-outs."
       }
     },
     {
@@ -845,6 +903,24 @@
         "strength": 40,
         "vertical": 55,
         "stamina": 98
+      },
+      "eligiblePositions": [
+        "PG"
+      ],
+      "physicalConstraints": {
+        "minHeightInches": 69,
+        "maxHeightInches": 75,
+        "minWeightLbs": 165,
+        "maxWeightLbs": 195,
+        "maxWingspanInches": "height + 3"
+      },
+      "capBreakerRecommendations": {
+        "targetAttributes": [
+          "passAccuracy",
+          "ballHandle"
+        ],
+        "allocationPoints": 5,
+        "rationale": "Triggers maximum ceiling animations and breaks passing accuracy thresholds into elite tier badge distributions early."
       }
     }
   ],

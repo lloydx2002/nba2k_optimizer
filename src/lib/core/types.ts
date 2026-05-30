@@ -21,6 +21,31 @@ export interface CapBreakerRow {
 	pointsByBase: Array<{ maxBase: number; points: number }>;
 }
 
+export interface ArchetypePhysicalConstraints {
+	minHeightInches?: number;
+	maxHeightInches?: number;
+	minWeightLbs?: number;
+	maxWeightLbs?: number;
+	minWingspanInches?: number;
+	maxWingspanInches?: number | string;
+}
+
+export interface ArchetypeCapBreakerRecommendations {
+	targetAttributes: AttributeId[];
+	allocationPoints: number;
+	rationale: string;
+}
+
+export interface ArchetypeDefinition {
+	id: string;
+	label: string;
+	defaultAttributes: Record<AttributeId, number>;
+	caps: Record<AttributeId, number>;
+	eligiblePositions?: Position[];
+	physicalConstraints?: ArchetypePhysicalConstraints;
+	capBreakerRecommendations?: ArchetypeCapBreakerRecommendations;
+}
+
 /** A badge definition with per-tier attribute requirements. */
 export interface BadgeDefinition {
 	id: string;
@@ -56,12 +81,7 @@ export interface GameData {
 	 */
 	positionCaps: Record<Position, Record<AttributeId, number>>;
 	positions: Record<Position, PositionBodyRange>;
-	archetypes: Array<{
-		id: string;
-		label: string;
-		defaultAttributes: Record<AttributeId, number>;
-		caps: Record<AttributeId, number>;
-	}>;
+	archetypes: ArchetypeDefinition[];
 	attributes: Array<{ id: AttributeId; label: string; min: number; max: number; category: string }>;
 	badges: BadgeDefinition[];
 	bodyRules: {
