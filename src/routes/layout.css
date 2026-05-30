@@ -1,0 +1,90 @@
+@import 'tailwindcss';
+
+/* ── Global dark base ─────────────────────────────────────── */
+html,
+body {
+	background-color: #09090f;
+	color: #e8e8f4;
+	min-height: 100vh;
+}
+
+/* ── Range input: dark accent + slim track ────────────────── */
+input[type='range'] {
+	accent-color: #818cf8;
+	cursor: pointer;
+}
+
+/* WebKit track */
+input[type='range']::-webkit-slider-runnable-track {
+	background: #2a2a40;
+	height: 4px;
+	border-radius: 2px;
+}
+
+/* WebKit thumb */
+input[type='range']::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #818cf8;
+	margin-top: -5px;
+	box-shadow: 0 0 0 2px #09090f, 0 0 0 3px #818cf8;
+}
+
+/* Firefox track */
+input[type='range']::-moz-range-track {
+	background: #2a2a40;
+	height: 4px;
+	border-radius: 2px;
+}
+
+/* Firefox thumb */
+input[type='range']::-moz-range-thumb {
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #818cf8;
+	border: none;
+	box-shadow: 0 0 0 2px #09090f, 0 0 0 3px #818cf8;
+}
+
+/* WebKit datalist tick marks */
+input[type='range']::-webkit-slider-container {
+	overflow: visible;
+}
+
+/* ── Select / input dark base ─────────────────────────────── */
+select,
+input[type='text'] {
+	background-color: #16162a;
+	color: #e8e8f4;
+	border-color: #2e2e4a;
+}
+
+select:focus,
+input[type='text']:focus {
+	outline: none;
+	border-color: #6366f1;
+	box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.25);
+}
+
+option {
+	background-color: #16162a;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────── */
+::-webkit-scrollbar {
+	width: 6px;
+	height: 6px;
+}
+::-webkit-scrollbar-track {
+	background: #0f0f1a;
+}
+::-webkit-scrollbar-thumb {
+	background: #2e2e4a;
+	border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: #4a4a6e;
+}
