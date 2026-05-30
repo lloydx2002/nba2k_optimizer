@@ -1,2315 +1,2523 @@
 {
-	"patchId": "2k26-launch",
-	"label": "2K26 Launch",
-	"positionCaps": {
-		"PG": {
-			"closeShot": 84,
-			"drivingLayup": 94,
-			"drivingDunk": 90,
-			"standingDunk": 60,
-			"postControl": 78,
-			"midRange": 96,
-			"threePt": 96,
-			"freeThrow": 99,
-			"passAccuracy": 99,
-			"ballHandle": 99,
-			"speedWithBall": 99,
-			"interiorDefense": 68,
-			"perimeterDefense": 92,
-			"steal": 92,
-			"block": 62,
-			"offRebound": 72,
-			"defRebound": 80,
-			"speed": 99,
-			"agility": 99,
-			"strength": 74,
-			"vertical": 90,
-			"stamina": 99
-		},
-		"SG": {
-			"closeShot": 88,
-			"drivingLayup": 95,
-			"drivingDunk": 92,
-			"standingDunk": 66,
-			"postControl": 80,
-			"midRange": 99,
-			"threePt": 99,
-			"freeThrow": 99,
-			"passAccuracy": 94,
-			"ballHandle": 96,
-			"speedWithBall": 96,
-			"interiorDefense": 72,
-			"perimeterDefense": 95,
-			"steal": 92,
-			"block": 66,
-			"offRebound": 74,
-			"defRebound": 82,
-			"speed": 97,
-			"agility": 97,
-			"strength": 80,
-			"vertical": 92,
-			"stamina": 99
-		},
-		"SF": {
-			"closeShot": 91,
-			"drivingLayup": 95,
-			"drivingDunk": 94,
-			"standingDunk": 76,
-			"postControl": 85,
-			"midRange": 97,
-			"threePt": 97,
-			"freeThrow": 97,
-			"passAccuracy": 92,
-			"ballHandle": 92,
-			"speedWithBall": 94,
-			"interiorDefense": 80,
-			"perimeterDefense": 97,
-			"steal": 94,
-			"block": 78,
-			"offRebound": 82,
-			"defRebound": 88,
-			"speed": 95,
-			"agility": 95,
-			"strength": 86,
-			"vertical": 94,
-			"stamina": 99
-		},
-		"PF": {
-			"closeShot": 95,
-			"drivingLayup": 90,
-			"drivingDunk": 90,
-			"standingDunk": 96,
-			"postControl": 96,
-			"midRange": 92,
-			"threePt": 90,
-			"freeThrow": 92,
-			"passAccuracy": 88,
-			"ballHandle": 85,
-			"speedWithBall": 87,
-			"interiorDefense": 94,
-			"perimeterDefense": 90,
-			"steal": 86,
-			"block": 92,
-			"offRebound": 96,
-			"defRebound": 98,
-			"speed": 90,
-			"agility": 90,
-			"strength": 96,
-			"vertical": 95,
-			"stamina": 99
-		},
-		"C": {
-			"closeShot": 96,
-			"drivingLayup": 82,
-			"drivingDunk": 84,
-			"standingDunk": 99,
-			"postControl": 98,
-			"midRange": 85,
-			"threePt": 82,
-			"freeThrow": 87,
-			"passAccuracy": 82,
-			"ballHandle": 76,
-			"speedWithBall": 80,
-			"interiorDefense": 99,
-			"perimeterDefense": 84,
-			"steal": 82,
-			"block": 99,
-			"offRebound": 99,
-			"defRebound": 99,
-			"speed": 82,
-			"agility": 80,
-			"strength": 99,
-			"vertical": 96,
-			"stamina": 99
-		}
-	},
-	"ovrWeights": {
-		"PG": {
-			"ballHandle": 0.115,
-			"passAccuracy": 0.1,
-			"speedWithBall": 0.09,
-			"speed": 0.09,
-			"agility": 0.09,
-			"threePt": 0.085,
-			"perimeterDefense": 0.075,
-			"steal": 0.065,
-			"midRange": 0.065,
-			"freeThrow": 0.05,
-			"drivingLayup": 0.045,
-			"stamina": 0.045,
-			"vertical": 0.04,
-			"drivingDunk": 0.035,
-			"closeShot": 0.035
-		},
-		"SG": {
-			"threePt": 0.115,
-			"midRange": 0.1,
-			"ballHandle": 0.09,
-			"speed": 0.09,
-			"agility": 0.09,
-			"perimeterDefense": 0.08,
-			"freeThrow": 0.07,
-			"steal": 0.065,
-			"drivingDunk": 0.065,
-			"passAccuracy": 0.055,
-			"drivingLayup": 0.055,
-			"stamina": 0.04,
-			"vertical": 0.04,
-			"closeShot": 0.04
-		},
-		"SF": {
-			"threePt": 0.1,
-			"perimeterDefense": 0.1,
-			"speed": 0.09,
-			"agility": 0.09,
-			"steal": 0.08,
-			"drivingDunk": 0.08,
-			"midRange": 0.08,
-			"ballHandle": 0.07,
-			"interiorDefense": 0.06,
-			"passAccuracy": 0.05,
-			"vertical": 0.05,
-			"stamina": 0.04,
-			"closeShot": 0.04,
-			"freeThrow": 0.04
-		},
-		"PF": {
-			"interiorDefense": 0.1,
-			"block": 0.09,
-			"offRebound": 0.09,
-			"defRebound": 0.09,
-			"standingDunk": 0.08,
-			"closeShot": 0.08,
-			"postControl": 0.07,
-			"strength": 0.07,
-			"drivingDunk": 0.06,
-			"midRange": 0.06,
-			"speed": 0.06,
-			"vertical": 0.05,
-			"agility": 0.05,
-			"stamina": 0.04
-		},
-		"C": {
-			"interiorDefense": 0.12,
-			"block": 0.1,
-			"offRebound": 0.09,
-			"defRebound": 0.09,
-			"strength": 0.08,
-			"standingDunk": 0.08,
-			"closeShot": 0.07,
-			"postControl": 0.06,
-			"vertical": 0.06,
-			"agility": 0.04,
-			"speed": 0.05,
-			"stamina": 0.05,
-			"passAccuracy": 0.03,
-			"midRange": 0.03
-		}
-	},
-	"positions": {
-		"PG": {
-			"heightInches": {
-				"min": 69,
-				"max": 80,
-				"ideal": 74
-			},
-			"weightLbs": {
-				"min": 150,
-				"max": 220
-			},
-			"wingspanInches": {
-				"min": 63,
-				"max": 86
-			}
-		},
-		"SG": {
-			"heightInches": {
-				"min": 69,
-				"max": 81,
-				"ideal": 77
-			},
-			"weightLbs": {
-				"min": 170,
-				"max": 230
-			},
-			"wingspanInches": {
-				"min": 63,
-				"max": 87
-			}
-		},
-		"SF": {
-			"heightInches": {
-				"min": 75,
-				"max": 82,
-				"ideal": 79
-			},
-			"weightLbs": {
-				"min": 185,
-				"max": 240
-			},
-			"wingspanInches": {
-				"min": 69,
-				"max": 88
-			}
-		},
-		"PF": {
-			"heightInches": {
-				"min": 76,
-				"max": 83,
-				"ideal": 81
-			},
-			"weightLbs": {
-				"min": 210,
-				"max": 265
-			},
-			"wingspanInches": {
-				"min": 70,
-				"max": 89
-			}
-		},
-		"C": {
-			"heightInches": {
-				"min": 78,
-				"max": 88,
-				"ideal": 85
-			},
-			"weightLbs": {
-				"min": 225,
-				"max": 285
-			},
-			"wingspanInches": {
-				"min": 72,
-				"max": 94
-			}
-		}
-	},
-	"bodyRules": {
-		"wingspanModifiers": {
-			"block": {
-				"perInchAboveHeight": 0.4,
-				"perInchBelowHeight": 0.4
-			},
-			"interiorDefense": {
-				"perInchAboveHeight": 0.3,
-				"perInchBelowHeight": 0.3
-			},
-			"steal": {
-				"perInchAboveHeight": 0.2,
-				"perInchBelowHeight": 0.2
-			},
-			"drivingLayup": {
-				"perInchAboveHeight": 0.2,
-				"perInchBelowHeight": 0.0
-			}
-		},
-		"heightPenalties": {
-			"speed": {
-				"perInchAboveIdeal": 1.0
-			},
-			"agility": {
-				"perInchAboveIdeal": 1.0
-			},
-			"ballHandle": {
-				"perInchAboveIdeal": 0.5
-			},
-			"speedWithBall": {
-				"perInchAboveIdeal": 0.5
-			},
-			"perimeterDefense": {
-				"perInchAboveIdeal": 0.5
-			},
-			"steal": {
-				"perInchAboveIdeal": 0.3
-			},
-			"passAccuracy": {
-				"perInchAboveIdeal": 0.2
-			}
-		}
-	},
-	"archetypes": [
-		{
-			"id": "floor-general",
-			"label": "Floor General",
-			"defaultAttributes": {
-				"closeShot": 58,
-				"drivingLayup": 70,
-				"drivingDunk": 60,
-				"standingDunk": 30,
-				"postControl": 45,
-				"midRange": 72,
-				"threePt": 76,
-				"freeThrow": 78,
-				"passAccuracy": 82,
-				"ballHandle": 86,
-				"speedWithBall": 80,
-				"interiorDefense": 44,
-				"perimeterDefense": 70,
-				"steal": 68,
-				"block": 35,
-				"offRebound": 35,
-				"defRebound": 48,
-				"speed": 88,
-				"agility": 86,
-				"strength": 48,
-				"vertical": 72,
-				"stamina": 92
-			},
-			"caps": {
-				"closeShot": 74,
-				"drivingLayup": 86,
-				"drivingDunk": 78,
-				"standingDunk": 50,
-				"postControl": 62,
-				"midRange": 90,
-				"threePt": 92,
-				"freeThrow": 94,
-				"passAccuracy": 97,
-				"ballHandle": 97,
-				"speedWithBall": 94,
-				"interiorDefense": 60,
-				"perimeterDefense": 86,
-				"steal": 84,
-				"block": 52,
-				"offRebound": 52,
-				"defRebound": 64,
-				"speed": 95,
-				"agility": 94,
-				"strength": 64,
-				"vertical": 84,
-				"stamina": 98
-			}
-		},
-		{
-			"id": "sharpshooter",
-			"label": "Sharpshooter",
-			"defaultAttributes": {
-				"closeShot": 62,
-				"drivingLayup": 68,
-				"drivingDunk": 58,
-				"standingDunk": 30,
-				"postControl": 48,
-				"midRange": 82,
-				"threePt": 88,
-				"freeThrow": 82,
-				"passAccuracy": 68,
-				"ballHandle": 74,
-				"speedWithBall": 72,
-				"interiorDefense": 42,
-				"perimeterDefense": 74,
-				"steal": 66,
-				"block": 32,
-				"offRebound": 36,
-				"defRebound": 50,
-				"speed": 82,
-				"agility": 80,
-				"strength": 52,
-				"vertical": 70,
-				"stamina": 90
-			},
-			"caps": {
-				"closeShot": 78,
-				"drivingLayup": 82,
-				"drivingDunk": 74,
-				"standingDunk": 52,
-				"postControl": 64,
-				"midRange": 97,
-				"threePt": 97,
-				"freeThrow": 97,
-				"passAccuracy": 82,
-				"ballHandle": 88,
-				"speedWithBall": 86,
-				"interiorDefense": 58,
-				"perimeterDefense": 88,
-				"steal": 80,
-				"block": 50,
-				"offRebound": 54,
-				"defRebound": 66,
-				"speed": 90,
-				"agility": 88,
-				"strength": 68,
-				"vertical": 82,
-				"stamina": 96
-			}
-		},
-		{
-			"id": "slasher",
-			"label": "Slasher",
-			"defaultAttributes": {
-				"closeShot": 72,
-				"drivingLayup": 82,
-				"drivingDunk": 86,
-				"standingDunk": 40,
-				"postControl": 50,
-				"midRange": 64,
-				"threePt": 56,
-				"freeThrow": 70,
-				"passAccuracy": 62,
-				"ballHandle": 72,
-				"speedWithBall": 74,
-				"interiorDefense": 52,
-				"perimeterDefense": 72,
-				"steal": 66,
-				"block": 44,
-				"offRebound": 50,
-				"defRebound": 60,
-				"speed": 86,
-				"agility": 86,
-				"strength": 68,
-				"vertical": 80,
-				"stamina": 92
-			},
-			"caps": {
-				"closeShot": 88,
-				"drivingLayup": 96,
-				"drivingDunk": 95,
-				"standingDunk": 62,
-				"postControl": 68,
-				"midRange": 80,
-				"threePt": 74,
-				"freeThrow": 86,
-				"passAccuracy": 76,
-				"ballHandle": 86,
-				"speedWithBall": 88,
-				"interiorDefense": 68,
-				"perimeterDefense": 86,
-				"steal": 82,
-				"block": 60,
-				"offRebound": 66,
-				"defRebound": 74,
-				"speed": 94,
-				"agility": 94,
-				"strength": 82,
-				"vertical": 92,
-				"stamina": 98
-			}
-		},
-		{
-			"id": "two-way",
-			"label": "Two-Way",
-			"defaultAttributes": {
-				"closeShot": 64,
-				"drivingLayup": 72,
-				"drivingDunk": 70,
-				"standingDunk": 36,
-				"postControl": 50,
-				"midRange": 74,
-				"threePt": 78,
-				"freeThrow": 74,
-				"passAccuracy": 70,
-				"ballHandle": 72,
-				"speedWithBall": 72,
-				"interiorDefense": 64,
-				"perimeterDefense": 80,
-				"steal": 74,
-				"block": 54,
-				"offRebound": 52,
-				"defRebound": 64,
-				"speed": 82,
-				"agility": 82,
-				"strength": 68,
-				"vertical": 74,
-				"stamina": 92
-			},
-			"caps": {
-				"closeShot": 80,
-				"drivingLayup": 88,
-				"drivingDunk": 86,
-				"standingDunk": 58,
-				"postControl": 70,
-				"midRange": 90,
-				"threePt": 90,
-				"freeThrow": 90,
-				"passAccuracy": 86,
-				"ballHandle": 88,
-				"speedWithBall": 86,
-				"interiorDefense": 80,
-				"perimeterDefense": 95,
-				"steal": 92,
-				"block": 72,
-				"offRebound": 68,
-				"defRebound": 80,
-				"speed": 92,
-				"agility": 92,
-				"strength": 82,
-				"vertical": 88,
-				"stamina": 98
-			}
-		},
-		{
-			"id": "post-scorer",
-			"label": "Post Scorer",
-			"defaultAttributes": {
-				"closeShot": 78,
-				"drivingLayup": 64,
-				"drivingDunk": 64,
-				"standingDunk": 78,
-				"postControl": 82,
-				"midRange": 68,
-				"threePt": 44,
-				"freeThrow": 66,
-				"passAccuracy": 62,
-				"ballHandle": 54,
-				"speedWithBall": 52,
-				"interiorDefense": 76,
-				"perimeterDefense": 56,
-				"steal": 50,
-				"block": 68,
-				"offRebound": 76,
-				"defRebound": 78,
-				"speed": 68,
-				"agility": 66,
-				"strength": 84,
-				"vertical": 68,
-				"stamina": 88
-			},
-			"caps": {
-				"closeShot": 94,
-				"drivingLayup": 80,
-				"drivingDunk": 80,
-				"standingDunk": 94,
-				"postControl": 97,
-				"midRange": 84,
-				"threePt": 62,
-				"freeThrow": 82,
-				"passAccuracy": 78,
-				"ballHandle": 70,
-				"speedWithBall": 68,
-				"interiorDefense": 92,
-				"perimeterDefense": 72,
-				"steal": 66,
-				"block": 84,
-				"offRebound": 94,
-				"defRebound": 94,
-				"speed": 78,
-				"agility": 76,
-				"strength": 96,
-				"vertical": 82,
-				"stamina": 96
-			}
-		},
-		{
-			"id": "rim-protector",
-			"label": "Rim Protector",
-			"defaultAttributes": {
-				"closeShot": 68,
-				"drivingLayup": 56,
-				"drivingDunk": 58,
-				"standingDunk": 80,
-				"postControl": 68,
-				"midRange": 56,
-				"threePt": 36,
-				"freeThrow": 58,
-				"passAccuracy": 62,
-				"ballHandle": 48,
-				"speedWithBall": 46,
-				"interiorDefense": 86,
-				"perimeterDefense": 54,
-				"steal": 48,
-				"block": 90,
-				"offRebound": 82,
-				"defRebound": 84,
-				"speed": 60,
-				"agility": 58,
-				"strength": 88,
-				"vertical": 74,
-				"stamina": 88
-			},
-			"caps": {
-				"closeShot": 84,
-				"drivingLayup": 72,
-				"drivingDunk": 74,
-				"standingDunk": 96,
-				"postControl": 84,
-				"midRange": 72,
-				"threePt": 54,
-				"freeThrow": 76,
-				"passAccuracy": 76,
-				"ballHandle": 64,
-				"speedWithBall": 62,
-				"interiorDefense": 99,
-				"perimeterDefense": 70,
-				"steal": 64,
-				"block": 99,
-				"offRebound": 98,
-				"defRebound": 98,
-				"speed": 72,
-				"agility": 70,
-				"strength": 98,
-				"vertical": 86,
-				"stamina": 96
-			}
-		}
-	],
-	"attributes": [
-		{
-			"id": "closeShot",
-			"label": "Close Shot",
-			"min": 25,
-			"max": 99,
-			"category": "finishing"
-		},
-		{
-			"id": "drivingLayup",
-			"label": "Driving Layup",
-			"min": 25,
-			"max": 99,
-			"category": "finishing"
-		},
-		{
-			"id": "drivingDunk",
-			"label": "Driving Dunk",
-			"min": 25,
-			"max": 99,
-			"category": "finishing"
-		},
-		{
-			"id": "standingDunk",
-			"label": "Standing Dunk",
-			"min": 25,
-			"max": 99,
-			"category": "finishing"
-		},
-		{
-			"id": "postControl",
-			"label": "Post Control",
-			"min": 25,
-			"max": 99,
-			"category": "finishing"
-		},
-		{
-			"id": "midRange",
-			"label": "Mid-Range Shot",
-			"min": 25,
-			"max": 99,
-			"category": "shooting"
-		},
-		{
-			"id": "threePt",
-			"label": "3PT Shot",
-			"min": 25,
-			"max": 99,
-			"category": "shooting"
-		},
-		{
-			"id": "freeThrow",
-			"label": "Free Throw",
-			"min": 25,
-			"max": 99,
-			"category": "shooting"
-		},
-		{
-			"id": "passAccuracy",
-			"label": "Pass Accuracy",
-			"min": 25,
-			"max": 99,
-			"category": "playmaking"
-		},
-		{
-			"id": "ballHandle",
-			"label": "Ball Handle",
-			"min": 25,
-			"max": 99,
-			"category": "playmaking"
-		},
-		{
-			"id": "speedWithBall",
-			"label": "Speed w/ Ball",
-			"min": 25,
-			"max": 99,
-			"category": "playmaking"
-		},
-		{
-			"id": "interiorDefense",
-			"label": "Interior Defense",
-			"min": 25,
-			"max": 99,
-			"category": "defense"
-		},
-		{
-			"id": "perimeterDefense",
-			"label": "Perimeter Defense",
-			"min": 25,
-			"max": 99,
-			"category": "defense"
-		},
-		{
-			"id": "steal",
-			"label": "Steal",
-			"min": 25,
-			"max": 99,
-			"category": "defense"
-		},
-		{
-			"id": "block",
-			"label": "Block",
-			"min": 25,
-			"max": 99,
-			"category": "defense"
-		},
-		{
-			"id": "offRebound",
-			"label": "Off. Rebound",
-			"min": 25,
-			"max": 99,
-			"category": "rebounding"
-		},
-		{
-			"id": "defRebound",
-			"label": "Def. Rebound",
-			"min": 25,
-			"max": 99,
-			"category": "rebounding"
-		},
-		{
-			"id": "speed",
-			"label": "Speed",
-			"min": 25,
-			"max": 99,
-			"category": "physical"
-		},
-		{
-			"id": "agility",
-			"label": "Agility",
-			"min": 25,
-			"max": 99,
-			"category": "physical"
-		},
-		{
-			"id": "strength",
-			"label": "Strength",
-			"min": 25,
-			"max": 99,
-			"category": "physical"
-		},
-		{
-			"id": "vertical",
-			"label": "Vertical",
-			"min": 25,
-			"max": 99,
-			"category": "physical"
-		},
-		{
-			"id": "stamina",
-			"label": "Stamina",
-			"min": 25,
-			"max": 99,
-			"category": "physical"
-		}
-	],
-	"badges": [
-		{
-			"id": "deadeye",
-			"label": "Deadeye",
-			"category": "shooting",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"midRange": 73,
-					"threePt": 73
-				},
-				"silver": {
-					"midRange": 85,
-					"threePt": 85
-				},
-				"gold": {
-					"midRange": 92,
-					"threePt": 92
-				},
-				"hof": {
-					"midRange": 95,
-					"threePt": 95
-				},
-				"legend": {
-					"midRange": 99,
-					"threePt": 99
-				}
-			},
-			"description": "Reduces the impact of a defender's contest on jump shots. Stay confident pulling up with a hand in your face."
-		},
-		{
-			"id": "limitless-range",
-			"label": "Limitless Range",
-			"category": "shooting",
-			"tiers": {
-				"bronze": {
-					"threePt": 83
-				},
-				"silver": {
-					"threePt": 89
-				},
-				"gold": {
-					"threePt": 93
-				},
-				"hof": {
-					"threePt": 96
-				},
-				"legend": {
-					"threePt": 99
-				}
-			},
-			"description": "Extends effective shooting range well beyond the arc. Deep threes become a weapon, not a prayer."
-		},
-		{
-			"id": "mini-marksman",
-			"label": "Mini Marksman",
-			"category": "shooting",
-			"heightMax": 75,
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"midRange": 71,
-					"threePt": 71
-				},
-				"silver": {
-					"midRange": 82,
-					"threePt": 82
-				},
-				"gold": {
-					"midRange": 94,
-					"threePt": 94
-				},
-				"hof": {
-					"midRange": 97,
-					"threePt": 97
-				},
-				"legend": {
-					"midRange": 99,
-					"threePt": 99
-				}
-			},
-			"description": "Shorter players hit a higher percentage on mid-range and three-point attempts, compensating for height disadvantage."
-		},
-		{
-			"id": "set-shot-specialist",
-			"label": "Set Shot Specialist",
-			"category": "shooting",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"midRange": 65,
-					"threePt": 65
-				},
-				"silver": {
-					"midRange": 78,
-					"threePt": 78
-				},
-				"gold": {
-					"midRange": 89,
-					"threePt": 89
-				},
-				"hof": {
-					"midRange": 93,
-					"threePt": 95
-				},
-				"legend": {
-					"midRange": 98,
-					"threePt": 98
-				}
-			},
-			"description": "Boosts accuracy on stationary mid-range and three-point shots \u2014 quick-stop pull-ups and catch-and-shoot looks alike."
-		},
-		{
-			"id": "shifty-shooter",
-			"label": "Shifty Shooter",
-			"category": "shooting",
-			"heightMax": 83,
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"midRange": 76,
-					"threePt": 76
-				},
-				"silver": {
-					"midRange": 87,
-					"threePt": 87
-				},
-				"gold": {
-					"midRange": 91,
-					"threePt": 91
-				},
-				"hof": {
-					"midRange": 96,
-					"threePt": 96
-				},
-				"legend": {
-					"midRange": 99,
-					"threePt": 99
-				}
-			},
-			"description": "Improves shooting off hesitations, side-steps, and quick direction changes, making shot creators harder to time."
-		},
-		{
-			"id": "ankle-assassin",
-			"label": "Ankle Assassin",
-			"category": "playmaking",
-			"heightMax": 82,
-			"tiers": {
-				"bronze": {
-					"ballHandle": 75
-				},
-				"silver": {
-					"ballHandle": 86
-				},
-				"gold": {
-					"ballHandle": 93
-				},
-				"hof": {
-					"ballHandle": 95
-				},
-				"legend": {
-					"ballHandle": 98
-				}
-			},
-			"description": "Increases the chance of snapping an opponent's ankles with crossovers and hesitation moves, leaving defenders on the floor."
-		},
-		{
-			"id": "bail-out",
-			"label": "Bail Out",
-			"category": "playmaking",
-			"tiers": {
-				"bronze": {
-					"passAccuracy": 85
-				},
-				"silver": {
-					"passAccuracy": 91
-				},
-				"gold": {
-					"passAccuracy": 94
-				},
-				"hof": {
-					"passAccuracy": 96
-				},
-				"legend": {
-					"passAccuracy": 99
-				}
-			},
-			"description": "Improves the ability to kick the ball out to an open teammate mid-drive or when double-teamed in the post."
-		},
-		{
-			"id": "break-starter",
-			"label": "Break Starter",
-			"category": "playmaking",
-			"tiers": {
-				"bronze": {
-					"passAccuracy": 65
-				},
-				"silver": {
-					"passAccuracy": 75
-				},
-				"gold": {
-					"passAccuracy": 87
-				},
-				"hof": {
-					"passAccuracy": 93
-				},
-				"legend": {
-					"passAccuracy": 98
-				}
-			},
-			"description": "Boosts outlet-pass accuracy and speed on fast breaks, turning defensive rebounds into instant transition buckets."
-		},
-		{
-			"id": "dimer",
-			"label": "Dimer",
-			"category": "playmaking",
-			"tiers": {
-				"bronze": {
-					"passAccuracy": 55
-				},
-				"silver": {
-					"passAccuracy": 71
-				},
-				"gold": {
-					"passAccuracy": 82
-				},
-				"hof": {
-					"passAccuracy": 92
-				},
-				"legend": {
-					"passAccuracy": 98
-				}
-			},
-			"description": "Open teammates receive a shooting boost when passed to in catch-and-shoot positions. Make the pass, get the assist."
-		},
-		{
-			"id": "handles-for-days",
-			"label": "Handles For Days",
-			"category": "playmaking",
-			"heightMax": 84,
-			"tiers": {
-				"bronze": {
-					"ballHandle": 71
-				},
-				"silver": {
-					"ballHandle": 81
-				},
-				"gold": {
-					"ballHandle": 90
-				},
-				"hof": {
-					"ballHandle": 94
-				},
-				"legend": {
-					"ballHandle": 97
-				}
-			},
-			"description": "Reduces stamina drain from dribble moves, letting ball handlers chain crossovers, hesitations, and combos without tiring."
-		},
-		{
-			"id": "lightning-launch",
-			"label": "Lightning Launch",
-			"category": "playmaking",
-			"heightMax": 83,
-			"tiers": {
-				"bronze": {
-					"speedWithBall": 68
-				},
-				"silver": {
-					"speedWithBall": 75
-				},
-				"gold": {
-					"speedWithBall": 86
-				},
-				"hof": {
-					"speedWithBall": 91
-				},
-				"legend": {
-					"speedWithBall": 94
-				}
-			},
-			"description": "Boosts acceleration when exploding off the dribble, making it harder for defenders to stay attached on first steps."
-		},
-		{
-			"id": "strong-handle",
-			"label": "Strong Handle",
-			"category": "playmaking",
-			"heightMax": 83,
-			"tiers": {
-				"bronze": {
-					"ballHandle": 60,
-					"strength": 60
-				},
-				"silver": {
-					"ballHandle": 67,
-					"strength": 65
-				},
-				"gold": {
-					"ballHandle": 73,
-					"strength": 73
-				},
-				"hof": {
-					"ballHandle": 77,
-					"strength": 84
-				},
-				"legend": {
-					"ballHandle": 80,
-					"strength": 93
-				}
-			},
-			"description": "Uses physical strength to protect the ball from poke attempts, especially effective against bigger defenders."
-		},
-		{
-			"id": "unpluckable",
-			"label": "Unpluckable",
-			"category": "playmaking",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"ballHandle": 70,
-					"postControl": 75
-				},
-				"silver": {
-					"ballHandle": 80,
-					"postControl": 86
-				},
-				"gold": {
-					"ballHandle": 92,
-					"postControl": 96
-				},
-				"hof": {
-					"ballHandle": 96
-				},
-				"legend": {
-					"ballHandle": 99
-				}
-			},
-			"description": "Significantly reduces the chance of getting stripped while dribbling in traffic or under defensive pressure."
-		},
-		{
-			"id": "versatile-visionary",
-			"label": "Versatile Visionary",
-			"category": "playmaking",
-			"tiers": {
-				"bronze": {
-					"passAccuracy": 70
-				},
-				"silver": {
-					"passAccuracy": 76
-				},
-				"gold": {
-					"passAccuracy": 84
-				},
-				"hof": {
-					"passAccuracy": 95
-				},
-				"legend": {
-					"passAccuracy": 99
-				}
-			},
-			"description": "Improves accuracy and zip on skip passes, full-court throws, and passes under heavy defensive pressure."
-		},
-		{
-			"id": "aerial-wizard",
-			"label": "Aerial Wizard",
-			"category": "finishing",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"drivingDunk": 64,
-					"standingDunk": 60
-				},
-				"silver": {
-					"drivingDunk": 70,
-					"standingDunk": 75
-				},
-				"gold": {
-					"drivingDunk": 80,
-					"standingDunk": 84
-				},
-				"hof": {
-					"drivingDunk": 89,
-					"standingDunk": 92
-				},
-				"legend": {
-					"drivingDunk": 97,
-					"standingDunk": 98
-				}
-			},
-			"description": "Improves the success rate on alley-oops and flashy dunks, and unlocks additional catch animations in traffic."
-		},
-		{
-			"id": "float-game",
-			"label": "Float Game",
-			"category": "finishing",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"closeShot": 68,
-					"drivingLayup": 65
-				},
-				"silver": {
-					"closeShot": 78,
-					"drivingLayup": 78
-				},
-				"gold": {
-					"closeShot": 86,
-					"drivingLayup": 88
-				},
-				"hof": {
-					"closeShot": 92,
-					"drivingLayup": 95
-				},
-				"legend": {
-					"closeShot": 98,
-					"drivingLayup": 98
-				}
-			},
-			"description": "Boosts the conversion rate on floaters, runners, and tear-drop attempts over outstretched defenders in the paint."
-		},
-		{
-			"id": "hook-specialist",
-			"label": "Hook Specialist",
-			"category": "finishing",
-			"tiers": {
-				"bronze": {
-					"closeShot": 60,
-					"postControl": 61
-				},
-				"silver": {
-					"closeShot": 75,
-					"postControl": 65
-				},
-				"gold": {
-					"closeShot": 87,
-					"postControl": 80
-				},
-				"hof": {
-					"closeShot": 94,
-					"postControl": 90
-				},
-				"legend": {
-					"closeShot": 99,
-					"postControl": 97
-				}
-			},
-			"description": "Improves accuracy and release speed on hook shots from the post, making them nearly unblockable when executed correctly."
-		},
-		{
-			"id": "layup-mixmaster",
-			"label": "Layup Mixmaster",
-			"category": "finishing",
-			"heightMax": 83,
-			"tiers": {
-				"bronze": {
-					"drivingLayup": 75
-				},
-				"silver": {
-					"drivingLayup": 85
-				},
-				"gold": {
-					"drivingLayup": 93
-				},
-				"hof": {
-					"drivingLayup": 97
-				},
-				"legend": {
-					"drivingLayup": 99
-				}
-			},
-			"description": "Unlocks and improves a wider variety of layup packages, letting guards and wings finish with creative touch in the lane."
-		},
-		{
-			"id": "paint-prodigy",
-			"label": "Paint Prodigy",
-			"category": "finishing",
-			"heightMin": 75,
-			"tiers": {
-				"bronze": {
-					"closeShot": 73
-				},
-				"silver": {
-					"closeShot": 84
-				},
-				"gold": {
-					"closeShot": 92
-				},
-				"hof": {
-					"closeShot": 96
-				},
-				"legend": {
-					"closeShot": 99
-				}
-			},
-			"description": "Boosts finishing ability for bigger players close to the basket, especially on power layups and drop steps."
-		},
-		{
-			"id": "physical-finisher",
-			"label": "Physical Finisher",
-			"category": "finishing",
-			"tiers": {
-				"bronze": {
-					"strength": 60,
-					"drivingLayup": 70
-				},
-				"silver": {
-					"strength": 67,
-					"drivingLayup": 80
-				},
-				"gold": {
-					"strength": 75,
-					"drivingLayup": 90
-				},
-				"hof": {
-					"strength": 83,
-					"drivingLayup": 96
-				},
-				"legend": {
-					"strength": 97,
-					"drivingLayup": 97
-				}
-			},
-			"description": "Increases contact dunk attempts and conversion rate when driving through traffic. Punish defenders who stand in the way."
-		},
-		{
-			"id": "post-fade-phenom",
-			"label": "Post Fade Phenom",
-			"category": "finishing",
-			"tiers": {
-				"bronze": {
-					"postControl": 60,
-					"midRange": 61
-				},
-				"silver": {
-					"postControl": 70,
-					"midRange": 71
-				},
-				"gold": {
-					"postControl": 79,
-					"midRange": 80
-				},
-				"hof": {
-					"postControl": 84,
-					"midRange": 90
-				},
-				"legend": {
-					"postControl": 90,
-					"midRange": 94
-				}
-			},
-			"description": "Improves accuracy on post fadeaway jumpers and step-back moves from the mid-range area."
-		},
-		{
-			"id": "post-powerhouse",
-			"label": "Post Powerhouse",
-			"category": "finishing",
-			"heightMin": 76,
-			"tiers": {
-				"bronze": {
-					"postControl": 64,
-					"strength": 70
-				},
-				"silver": {
-					"postControl": 75,
-					"strength": 79
-				},
-				"gold": {
-					"postControl": 85,
-					"strength": 86
-				},
-				"hof": {
-					"postControl": 93,
-					"strength": 95
-				},
-				"legend": {
-					"postControl": 98,
-					"strength": 96
-				}
-			},
-			"description": "Allows post scorers to power through defenders and drop step with authority, making it hard to front or back them down."
-		},
-		{
-			"id": "post-up-poet",
-			"label": "Post-Up Poet",
-			"category": "finishing",
-			"heightMin": 72,
-			"tiers": {
-				"bronze": {
-					"postControl": 67
-				},
-				"silver": {
-					"postControl": 77
-				},
-				"gold": {
-					"postControl": 87
-				},
-				"hof": {
-					"postControl": 95
-				},
-				"legend": {
-					"postControl": 99
-				}
-			},
-			"description": "Overall boost to post-game efficiency \u2014 better footwork, stronger finishes, and improved hook and drop-step animations."
-		},
-		{
-			"id": "posterizer",
-			"label": "Posterizer",
-			"category": "finishing",
-			"tiers": {
-				"bronze": {
-					"drivingDunk": 73,
-					"vertical": 65
-				},
-				"silver": {
-					"drivingDunk": 87,
-					"vertical": 75
-				},
-				"gold": {
-					"drivingDunk": 93,
-					"vertical": 80
-				},
-				"hof": {
-					"drivingDunk": 96,
-					"vertical": 85
-				},
-				"legend": {
-					"drivingDunk": 99,
-					"vertical": 90
-				}
-			},
-			"description": "Increases the chance of throwing down a powerful dunk over a defender, turning a basket into a highlight and a foul call."
-		},
-		{
-			"id": "rise-up",
-			"label": "Rise Up",
-			"category": "finishing",
-			"heightMin": 78,
-			"tiers": {
-				"bronze": {
-					"standingDunk": 72,
-					"vertical": 60
-				},
-				"silver": {
-					"standingDunk": 81,
-					"vertical": 62
-				},
-				"gold": {
-					"standingDunk": 90,
-					"vertical": 66
-				},
-				"hof": {
-					"standingDunk": 95,
-					"vertical": 69
-				},
-				"legend": {
-					"standingDunk": 99,
-					"vertical": 71
-				}
-			},
-			"description": "Improves putback dunks and standing alley-oop catches near the rim. Bigs who crash the glass get rewarded."
-		},
-		{
-			"id": "challenger",
-			"label": "Challenger",
-			"category": "defense",
-			"heightMax": 83,
-			"tiers": {
-				"bronze": {
-					"perimeterDefense": 71
-				},
-				"silver": {
-					"perimeterDefense": 82
-				},
-				"gold": {
-					"perimeterDefense": 92
-				},
-				"hof": {
-					"perimeterDefense": 95
-				},
-				"legend": {
-					"perimeterDefense": 99
-				}
-			},
-			"description": "Boosts the effectiveness of timed shot contests on jump shots, making perimeter defenders a real threat to shooters."
-		},
-		{
-			"id": "glove",
-			"label": "Glove",
-			"category": "defense",
-			"heightMax": 84,
-			"tiers": {
-				"bronze": {
-					"steal": 67
-				},
-				"silver": {
-					"steal": 79
-				},
-				"gold": {
-					"steal": 91
-				},
-				"hof": {
-					"steal": 96
-				},
-				"legend": {
-					"steal": 99
-				}
-			},
-			"description": "Improves the ability to poke or swipe the ball away from ball handlers. Active hands create turnovers."
-		},
-		{
-			"id": "high-flying-denier",
-			"label": "High-Flying Denier",
-			"category": "defense",
-			"heightMin": 75,
-			"tiers": {
-				"bronze": {
-					"block": 68,
-					"vertical": 60
-				},
-				"silver": {
-					"block": 78,
-					"vertical": 74
-				},
-				"gold": {
-					"block": 88,
-					"vertical": 80
-				},
-				"hof": {
-					"block": 92,
-					"vertical": 83
-				},
-				"legend": {
-					"block": 99,
-					"vertical": 85
-				}
-			},
-			"description": "Improves shot blocking on athletic rim protection attempts, contesting lobs and drives with vertical presence."
-		},
-		{
-			"id": "immovable-enforcer",
-			"label": "Immovable Enforcer",
-			"category": "defense",
-			"tiers": {
-				"bronze": {
-					"perimeterDefense": 62,
-					"strength": 71
-				},
-				"silver": {
-					"perimeterDefense": 72,
-					"strength": 82
-				},
-				"gold": {
-					"perimeterDefense": 84,
-					"strength": 85
-				},
-				"hof": {
-					"perimeterDefense": 89,
-					"strength": 91
-				},
-				"legend": {
-					"perimeterDefense": 94,
-					"strength": 92
-				}
-			},
-			"description": "Allows defenders to absorb physical contact and hold ground against driving ball handlers, reducing easy buckets."
-		},
-		{
-			"id": "interceptor",
-			"label": "Interceptor",
-			"category": "defense",
-			"tiers": {
-				"bronze": {
-					"steal": 60
-				},
-				"silver": {
-					"steal": 73
-				},
-				"gold": {
-					"steal": 85
-				},
-				"hof": {
-					"steal": 94
-				},
-				"legend": {
-					"steal": 98
-				}
-			},
-			"description": "Increases the chance of jumping passing lanes and picking off passes \u2014 great for players who read the game."
-		},
-		{
-			"id": "off-ball-pest",
-			"label": "Off-Ball Pest",
-			"category": "defense",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"interiorDefense": 69,
-					"perimeterDefense": 58
-				},
-				"silver": {
-					"interiorDefense": 76,
-					"perimeterDefense": 68
-				},
-				"gold": {
-					"interiorDefense": 85,
-					"perimeterDefense": 80
-				},
-				"hof": {
-					"interiorDefense": 94,
-					"perimeterDefense": 87
-				},
-				"legend": {
-					"interiorDefense": 97,
-					"perimeterDefense": 98
-				}
-			},
-			"description": "Improves ability to disrupt off-ball movement, deny cuts, and make life difficult for opponents without the ball."
-		},
-		{
-			"id": "on-ball-menace",
-			"label": "On-Ball Menace",
-			"category": "defense",
-			"heightMax": 81,
-			"tiers": {
-				"bronze": {
-					"perimeterDefense": 74,
-					"agility": 70
-				},
-				"silver": {
-					"perimeterDefense": 85,
-					"agility": 76
-				},
-				"gold": {
-					"perimeterDefense": 91,
-					"agility": 80
-				},
-				"hof": {
-					"perimeterDefense": 96,
-					"agility": 84
-				},
-				"legend": {
-					"perimeterDefense": 99,
-					"agility": 86
-				}
-			},
-			"description": "Boosts lateral quickness and defensive positioning when guarding the ball handler, making it harder to get by."
-		},
-		{
-			"id": "paint-patroller",
-			"label": "Paint Patroller",
-			"category": "defense",
-			"heightMin": 78,
-			"tiers": {
-				"bronze": {
-					"interiorDefense": 60,
-					"block": 74
-				},
-				"silver": {
-					"interiorDefense": 70,
-					"block": 84
-				},
-				"gold": {
-					"interiorDefense": 77,
-					"block": 93
-				},
-				"hof": {
-					"interiorDefense": 84,
-					"block": 97
-				},
-				"legend": {
-					"interiorDefense": 89,
-					"block": 99
-				}
-			},
-			"description": "Protects the paint with improved weak-side help-defense blocks and better timing on shot contests near the rim."
-		},
-		{
-			"id": "pick-dodger",
-			"label": "Pick Dodger",
-			"category": "defense",
-			"heightMax": 82,
-			"tiers": {
-				"bronze": {
-					"perimeterDefense": 73,
-					"agility": 71
-				},
-				"silver": {
-					"perimeterDefense": 83,
-					"agility": 75
-				},
-				"gold": {
-					"perimeterDefense": 90,
-					"agility": 79
-				},
-				"hof": {
-					"perimeterDefense": 97,
-					"agility": 85
-				},
-				"legend": {
-					"perimeterDefense": 99,
-					"agility": 92
-				}
-			},
-			"description": "Reduces the impact of screens and improves the ability to fight through picks cleanly to stay on the ball handler."
-		},
-		{
-			"id": "post-lockdown",
-			"label": "Post Lockdown",
-			"category": "defense",
-			"heightMin": 77,
-			"tiers": {
-				"bronze": {
-					"interiorDefense": 74,
-					"strength": 70
-				},
-				"silver": {
-					"interiorDefense": 82,
-					"strength": 78
-				},
-				"gold": {
-					"interiorDefense": 88,
-					"strength": 84
-				},
-				"hof": {
-					"interiorDefense": 93,
-					"strength": 92
-				},
-				"legend": {
-					"interiorDefense": 99,
-					"strength": 97
-				}
-			},
-			"description": "Strengthens defensive ability in the post, reducing the effectiveness of drop steps, hooks, and spins against you."
-		},
-		{
-			"id": "boxout-beast",
-			"label": "Boxout Beast",
-			"category": "rebounding",
-			"heightMin": 75,
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"offRebound": 55,
-					"defRebound": 55
-				},
-				"silver": {
-					"offRebound": 70,
-					"defRebound": 70
-				},
-				"gold": {
-					"offRebound": 85,
-					"defRebound": 85
-				},
-				"hof": {
-					"offRebound": 94,
-					"defRebound": 94
-				},
-				"legend": {
-					"offRebound": 98,
-					"defRebound": 98
-				}
-			},
-			"description": "Establishes stronger rebounding position by boxing out more effectively, preventing opponents from getting easy boards."
-		},
-		{
-			"id": "rebound-chaser",
-			"label": "Rebound Chaser",
-			"category": "rebounding",
-			"requirementLogic": "OR",
-			"tiers": {
-				"bronze": {
-					"offRebound": 60,
-					"defRebound": 60
-				},
-				"silver": {
-					"offRebound": 80,
-					"defRebound": 80
-				},
-				"gold": {
-					"offRebound": 92,
-					"defRebound": 92
-				},
-				"hof": {
-					"offRebound": 96,
-					"defRebound": 96
-				},
-				"legend": {
-					"offRebound": 99,
-					"defRebound": 99
-				}
-			},
-			"description": "Improves the ability to anticipate missed shots and track down rebounds outside the paint \u2014 great for athletic bigs."
-		},
-		{
-			"id": "brick-wall",
-			"label": "Brick Wall",
-			"category": "general",
-			"heightMin": 77,
-			"tiers": {
-				"bronze": {
-					"strength": 72
-				},
-				"silver": {
-					"strength": 83
-				},
-				"gold": {
-					"strength": 91
-				},
-				"hof": {
-					"strength": 95
-				},
-				"legend": {
-					"strength": 99
-				}
-			},
-			"description": "Sets harder, more effective screens that knock defenders off-balance and create clean separation for teammates."
-		},
-		{
-			"id": "pogo-stick",
-			"label": "Pogo Stick",
-			"category": "general",
-			"heightMin": 76,
-			"tiers": {
-				"bronze": {
-					"vertical": 63
-				},
-				"silver": {
-					"vertical": 70
-				},
-				"gold": {
-					"vertical": 77
-				},
-				"hof": {
-					"vertical": 83
-				},
-				"legend": {
-					"vertical": 88
-				}
-			},
-			"description": "Improves the speed at which a player gets back off the ground after landing, allowing for quicker follow-up jumps."
-		},
-		{
-			"id": "slippery-off-ball",
-			"label": "Slippery Off-Ball",
-			"category": "general",
-			"heightMax": 81,
-			"tiers": {
-				"bronze": {
-					"speed": 57,
-					"agility": 57
-				},
-				"silver": {
-					"speed": 73,
-					"agility": 65
-				},
-				"gold": {
-					"speed": 85,
-					"agility": 77
-				},
-				"hof": {
-					"speed": 92,
-					"agility": 88
-				},
-				"legend": {
-					"speed": 99,
-					"agility": 96
-				}
-			},
-			"description": "Improves the ability to shake defenders on cuts, curls, and off-ball movement, creating open looks without the ball."
-		}
-	],
-	"capBreakers": {
-		"maxSpecializationBreakers": 2,
-		"specializationBreakers": [
-			{
-				"id": "spec-finishing",
-				"label": "Finishing specialization",
-				"attributeId": "drivingDunk",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 6
-					},
-					{
-						"maxBase": 85,
-						"points": 4
-					},
-					{
-						"maxBase": 99,
-						"points": 2
-					}
-				]
-			},
-			{
-				"id": "spec-shooting",
-				"label": "Shooting specialization",
-				"attributeId": "threePt",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 6
-					},
-					{
-						"maxBase": 85,
-						"points": 4
-					},
-					{
-						"maxBase": 99,
-						"points": 2
-					}
-				]
-			},
-			{
-				"id": "spec-playmaking",
-				"label": "Playmaking specialization",
-				"attributeId": "ballHandle",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 6
-					},
-					{
-						"maxBase": 85,
-						"points": 4
-					},
-					{
-						"maxBase": 99,
-						"points": 2
-					}
-				]
-			},
-			{
-				"id": "spec-defense",
-				"label": "Defense specialization",
-				"attributeId": "perimeterDefense",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 6
-					},
-					{
-						"maxBase": 85,
-						"points": 4
-					},
-					{
-						"maxBase": 99,
-						"points": 2
-					}
-				]
-			},
-			{
-				"id": "spec-rebounding",
-				"label": "Rebounding specialization",
-				"attributeId": "defRebound",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 6
-					},
-					{
-						"maxBase": 85,
-						"points": 4
-					},
-					{
-						"maxBase": 99,
-						"points": 2
-					}
-				]
-			}
-		],
-		"attributeBreakers": [
-			{
-				"id": "cb-speed",
-				"label": "Speed",
-				"attributeId": "speed",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-agility",
-				"label": "Agility",
-				"attributeId": "agility",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-three",
-				"label": "3PT",
-				"attributeId": "threePt",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-mid",
-				"label": "Mid-Range",
-				"attributeId": "midRange",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-ball-handle",
-				"label": "Ball Handle",
-				"attributeId": "ballHandle",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-pass",
-				"label": "Pass Acc.",
-				"attributeId": "passAccuracy",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-driving-dunk",
-				"label": "Drv. Dunk",
-				"attributeId": "drivingDunk",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-standing-dunk",
-				"label": "Std. Dunk",
-				"attributeId": "standingDunk",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-close-shot",
-				"label": "Close Shot",
-				"attributeId": "closeShot",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-perimeter-d",
-				"label": "Per. Def.",
-				"attributeId": "perimeterDefense",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-steal",
-				"label": "Steal",
-				"attributeId": "steal",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-block",
-				"label": "Block",
-				"attributeId": "block",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-interior-d",
-				"label": "Int. Def.",
-				"attributeId": "interiorDefense",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-rebound",
-				"label": "Rebound",
-				"attributeId": "defRebound",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-strength",
-				"label": "Strength",
-				"attributeId": "strength",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			},
-			{
-				"id": "cb-vertical",
-				"label": "Vertical",
-				"attributeId": "vertical",
-				"pointsByBase": [
-					{
-						"maxBase": 70,
-						"points": 5
-					},
-					{
-						"maxBase": 85,
-						"points": 3
-					},
-					{
-						"maxBase": 99,
-						"points": 1
-					}
-				]
-			}
-		]
-	},
-	"appearancePresets": [
-		{
-			"id": "preset-1",
-			"label": "Preset 1"
-		},
-		{
-			"id": "preset-2",
-			"label": "Preset 2"
-		}
-	],
-	"skinTones": [
-		{
-			"id": "skin-1",
-			"label": "Tone 1"
-		},
-		{
-			"id": "skin-2",
-			"label": "Tone 2"
-		},
-		{
-			"id": "skin-3",
-			"label": "Tone 3"
-		}
-	],
-	"hair": [
-		{
-			"id": "hair-1",
-			"label": "Short"
-		},
-		{
-			"id": "hair-2",
-			"label": "Buzz"
-		},
-		{
-			"id": "hair-3",
-			"label": "Medium"
-		}
-	]
+  "patchId": "2k26-launch",
+  "label": "2K26 Launch",
+  "positionCaps": {
+    "PG": {
+      "closeShot": 84,
+      "drivingLayup": 94,
+      "drivingDunk": 90,
+      "standingDunk": 60,
+      "postControl": 78,
+      "midRange": 96,
+      "threePt": 96,
+      "freeThrow": 99,
+      "passAccuracy": 99,
+      "ballHandle": 99,
+      "speedWithBall": 99,
+      "interiorDefense": 68,
+      "perimeterDefense": 92,
+      "steal": 92,
+      "block": 62,
+      "offRebound": 72,
+      "defRebound": 80,
+      "speed": 99,
+      "agility": 99,
+      "strength": 74,
+      "vertical": 90,
+      "stamina": 99
+    },
+    "SG": {
+      "closeShot": 88,
+      "drivingLayup": 95,
+      "drivingDunk": 92,
+      "standingDunk": 66,
+      "postControl": 80,
+      "midRange": 99,
+      "threePt": 99,
+      "freeThrow": 99,
+      "passAccuracy": 94,
+      "ballHandle": 96,
+      "speedWithBall": 96,
+      "interiorDefense": 72,
+      "perimeterDefense": 95,
+      "steal": 92,
+      "block": 66,
+      "offRebound": 74,
+      "defRebound": 82,
+      "speed": 97,
+      "agility": 97,
+      "strength": 80,
+      "vertical": 92,
+      "stamina": 99
+    },
+    "SF": {
+      "closeShot": 91,
+      "drivingLayup": 95,
+      "drivingDunk": 94,
+      "standingDunk": 76,
+      "postControl": 85,
+      "midRange": 97,
+      "threePt": 97,
+      "freeThrow": 97,
+      "passAccuracy": 92,
+      "ballHandle": 92,
+      "speedWithBall": 94,
+      "interiorDefense": 80,
+      "perimeterDefense": 97,
+      "steal": 94,
+      "block": 78,
+      "offRebound": 82,
+      "defRebound": 88,
+      "speed": 95,
+      "agility": 95,
+      "strength": 86,
+      "vertical": 94,
+      "stamina": 99
+    },
+    "PF": {
+      "closeShot": 95,
+      "drivingLayup": 90,
+      "drivingDunk": 90,
+      "standingDunk": 96,
+      "postControl": 96,
+      "midRange": 92,
+      "threePt": 90,
+      "freeThrow": 92,
+      "passAccuracy": 88,
+      "ballHandle": 85,
+      "speedWithBall": 87,
+      "interiorDefense": 94,
+      "perimeterDefense": 90,
+      "steal": 86,
+      "block": 92,
+      "offRebound": 96,
+      "defRebound": 98,
+      "speed": 90,
+      "agility": 90,
+      "strength": 96,
+      "vertical": 95,
+      "stamina": 99
+    },
+    "C": {
+      "closeShot": 96,
+      "drivingLayup": 82,
+      "drivingDunk": 84,
+      "standingDunk": 99,
+      "postControl": 98,
+      "midRange": 85,
+      "threePt": 82,
+      "freeThrow": 87,
+      "passAccuracy": 82,
+      "ballHandle": 76,
+      "speedWithBall": 80,
+      "interiorDefense": 99,
+      "perimeterDefense": 84,
+      "steal": 82,
+      "block": 99,
+      "offRebound": 99,
+      "defRebound": 99,
+      "speed": 82,
+      "agility": 80,
+      "strength": 99,
+      "vertical": 96,
+      "stamina": 99
+    }
+  },
+  "ovrWeights": {
+    "PG": {
+      "ballHandle": 0.115,
+      "passAccuracy": 0.1,
+      "speedWithBall": 0.09,
+      "speed": 0.09,
+      "agility": 0.09,
+      "threePt": 0.085,
+      "perimeterDefense": 0.075,
+      "steal": 0.065,
+      "midRange": 0.065,
+      "freeThrow": 0.05,
+      "drivingLayup": 0.045,
+      "stamina": 0.045,
+      "vertical": 0.04,
+      "drivingDunk": 0.035,
+      "closeShot": 0.035
+    },
+    "SG": {
+      "threePt": 0.115,
+      "midRange": 0.1,
+      "ballHandle": 0.09,
+      "speed": 0.09,
+      "agility": 0.09,
+      "perimeterDefense": 0.08,
+      "freeThrow": 0.07,
+      "steal": 0.065,
+      "drivingDunk": 0.065,
+      "passAccuracy": 0.055,
+      "drivingLayup": 0.055,
+      "stamina": 0.04,
+      "vertical": 0.04,
+      "closeShot": 0.04
+    },
+    "SF": {
+      "threePt": 0.1,
+      "perimeterDefense": 0.1,
+      "speed": 0.09,
+      "agility": 0.09,
+      "steal": 0.08,
+      "drivingDunk": 0.08,
+      "midRange": 0.08,
+      "ballHandle": 0.07,
+      "interiorDefense": 0.06,
+      "passAccuracy": 0.05,
+      "vertical": 0.05,
+      "stamina": 0.04,
+      "closeShot": 0.04,
+      "freeThrow": 0.04
+    },
+    "PF": {
+      "interiorDefense": 0.1,
+      "block": 0.09,
+      "offRebound": 0.09,
+      "defRebound": 0.09,
+      "standingDunk": 0.08,
+      "closeShot": 0.08,
+      "postControl": 0.07,
+      "strength": 0.07,
+      "drivingDunk": 0.06,
+      "midRange": 0.06,
+      "speed": 0.06,
+      "vertical": 0.05,
+      "agility": 0.05,
+      "stamina": 0.04
+    },
+    "C": {
+      "interiorDefense": 0.12,
+      "block": 0.1,
+      "offRebound": 0.09,
+      "defRebound": 0.09,
+      "strength": 0.08,
+      "standingDunk": 0.08,
+      "closeShot": 0.07,
+      "postControl": 0.06,
+      "vertical": 0.06,
+      "agility": 0.04,
+      "speed": 0.05,
+      "stamina": 0.05,
+      "passAccuracy": 0.03,
+      "midRange": 0.03
+    }
+  },
+  "positions": {
+    "PG": {
+      "heightInches": {
+        "min": 69,
+        "max": 80,
+        "ideal": 74
+      },
+      "weightLbs": {
+        "min": 150,
+        "max": 220
+      },
+      "wingspanInches": {
+        "min": 63,
+        "max": 86
+      }
+    },
+    "SG": {
+      "heightInches": {
+        "min": 69,
+        "max": 81,
+        "ideal": 77
+      },
+      "weightLbs": {
+        "min": 170,
+        "max": 230
+      },
+      "wingspanInches": {
+        "min": 63,
+        "max": 87
+      }
+    },
+    "SF": {
+      "heightInches": {
+        "min": 75,
+        "max": 82,
+        "ideal": 79
+      },
+      "weightLbs": {
+        "min": 185,
+        "max": 240
+      },
+      "wingspanInches": {
+        "min": 69,
+        "max": 88
+      }
+    },
+    "PF": {
+      "heightInches": {
+        "min": 76,
+        "max": 83,
+        "ideal": 81
+      },
+      "weightLbs": {
+        "min": 210,
+        "max": 265
+      },
+      "wingspanInches": {
+        "min": 70,
+        "max": 89
+      }
+    },
+    "C": {
+      "heightInches": {
+        "min": 78,
+        "max": 88,
+        "ideal": 85
+      },
+      "weightLbs": {
+        "min": 225,
+        "max": 285
+      },
+      "wingspanInches": {
+        "min": 72,
+        "max": 94
+      }
+    }
+  },
+  "bodyRules": {
+    "wingspanModifiers": {
+      "block": {
+        "perInchAboveHeight": 0.4,
+        "perInchBelowHeight": 0.4
+      },
+      "interiorDefense": {
+        "perInchAboveHeight": 0.3,
+        "perInchBelowHeight": 0.3
+      },
+      "steal": {
+        "perInchAboveHeight": 0.2,
+        "perInchBelowHeight": 0.2
+      },
+      "drivingLayup": {
+        "perInchAboveHeight": 0.2,
+        "perInchBelowHeight": 0
+      }
+    },
+    "heightPenalties": {
+      "speed": {
+        "perInchAboveIdeal": 1
+      },
+      "agility": {
+        "perInchAboveIdeal": 1
+      },
+      "ballHandle": {
+        "perInchAboveIdeal": 0.5
+      },
+      "speedWithBall": {
+        "perInchAboveIdeal": 0.5
+      },
+      "perimeterDefense": {
+        "perInchAboveIdeal": 0.5
+      },
+      "steal": {
+        "perInchAboveIdeal": 0.3
+      },
+      "passAccuracy": {
+        "perInchAboveIdeal": 0.2
+      }
+    }
+  },
+  "archetypes": [
+    {
+      "id": "floor-general",
+      "label": "Floor General",
+      "defaultAttributes": {
+        "closeShot": 58,
+        "drivingLayup": 70,
+        "drivingDunk": 60,
+        "standingDunk": 30,
+        "postControl": 45,
+        "midRange": 72,
+        "threePt": 76,
+        "freeThrow": 78,
+        "passAccuracy": 82,
+        "ballHandle": 86,
+        "speedWithBall": 80,
+        "interiorDefense": 44,
+        "perimeterDefense": 70,
+        "steal": 68,
+        "block": 35,
+        "offRebound": 35,
+        "defRebound": 48,
+        "speed": 88,
+        "agility": 86,
+        "strength": 48,
+        "vertical": 72,
+        "stamina": 92
+      },
+      "caps": {
+        "closeShot": 74,
+        "drivingLayup": 86,
+        "drivingDunk": 78,
+        "standingDunk": 50,
+        "postControl": 62,
+        "midRange": 90,
+        "threePt": 92,
+        "freeThrow": 94,
+        "passAccuracy": 97,
+        "ballHandle": 97,
+        "speedWithBall": 94,
+        "interiorDefense": 60,
+        "perimeterDefense": 86,
+        "steal": 84,
+        "block": 52,
+        "offRebound": 52,
+        "defRebound": 64,
+        "speed": 95,
+        "agility": 94,
+        "strength": 64,
+        "vertical": 84,
+        "stamina": 98
+      }
+    },
+    {
+      "id": "sharpshooter",
+      "label": "Sharpshooter",
+      "defaultAttributes": {
+        "closeShot": 62,
+        "drivingLayup": 68,
+        "drivingDunk": 58,
+        "standingDunk": 30,
+        "postControl": 48,
+        "midRange": 82,
+        "threePt": 88,
+        "freeThrow": 82,
+        "passAccuracy": 68,
+        "ballHandle": 74,
+        "speedWithBall": 72,
+        "interiorDefense": 42,
+        "perimeterDefense": 74,
+        "steal": 66,
+        "block": 32,
+        "offRebound": 36,
+        "defRebound": 50,
+        "speed": 82,
+        "agility": 80,
+        "strength": 52,
+        "vertical": 70,
+        "stamina": 90
+      },
+      "caps": {
+        "closeShot": 78,
+        "drivingLayup": 82,
+        "drivingDunk": 74,
+        "standingDunk": 52,
+        "postControl": 64,
+        "midRange": 97,
+        "threePt": 97,
+        "freeThrow": 97,
+        "passAccuracy": 82,
+        "ballHandle": 88,
+        "speedWithBall": 86,
+        "interiorDefense": 58,
+        "perimeterDefense": 88,
+        "steal": 80,
+        "block": 50,
+        "offRebound": 54,
+        "defRebound": 66,
+        "speed": 90,
+        "agility": 88,
+        "strength": 68,
+        "vertical": 82,
+        "stamina": 96
+      }
+    },
+    {
+      "id": "slasher",
+      "label": "Slasher",
+      "defaultAttributes": {
+        "closeShot": 72,
+        "drivingLayup": 82,
+        "drivingDunk": 86,
+        "standingDunk": 40,
+        "postControl": 50,
+        "midRange": 64,
+        "threePt": 56,
+        "freeThrow": 70,
+        "passAccuracy": 62,
+        "ballHandle": 72,
+        "speedWithBall": 74,
+        "interiorDefense": 52,
+        "perimeterDefense": 72,
+        "steal": 66,
+        "block": 44,
+        "offRebound": 50,
+        "defRebound": 60,
+        "speed": 86,
+        "agility": 86,
+        "strength": 68,
+        "vertical": 80,
+        "stamina": 92
+      },
+      "caps": {
+        "closeShot": 88,
+        "drivingLayup": 96,
+        "drivingDunk": 95,
+        "standingDunk": 62,
+        "postControl": 68,
+        "midRange": 80,
+        "threePt": 74,
+        "freeThrow": 86,
+        "passAccuracy": 76,
+        "ballHandle": 86,
+        "speedWithBall": 88,
+        "interiorDefense": 68,
+        "perimeterDefense": 86,
+        "steal": 82,
+        "block": 60,
+        "offRebound": 66,
+        "defRebound": 74,
+        "speed": 94,
+        "agility": 94,
+        "strength": 82,
+        "vertical": 92,
+        "stamina": 98
+      }
+    },
+    {
+      "id": "two-way",
+      "label": "Two-Way",
+      "defaultAttributes": {
+        "closeShot": 64,
+        "drivingLayup": 72,
+        "drivingDunk": 70,
+        "standingDunk": 36,
+        "postControl": 50,
+        "midRange": 74,
+        "threePt": 78,
+        "freeThrow": 74,
+        "passAccuracy": 70,
+        "ballHandle": 72,
+        "speedWithBall": 72,
+        "interiorDefense": 64,
+        "perimeterDefense": 80,
+        "steal": 74,
+        "block": 54,
+        "offRebound": 52,
+        "defRebound": 64,
+        "speed": 82,
+        "agility": 82,
+        "strength": 68,
+        "vertical": 74,
+        "stamina": 92
+      },
+      "caps": {
+        "closeShot": 80,
+        "drivingLayup": 88,
+        "drivingDunk": 86,
+        "standingDunk": 58,
+        "postControl": 70,
+        "midRange": 90,
+        "threePt": 90,
+        "freeThrow": 90,
+        "passAccuracy": 86,
+        "ballHandle": 88,
+        "speedWithBall": 86,
+        "interiorDefense": 80,
+        "perimeterDefense": 95,
+        "steal": 92,
+        "block": 72,
+        "offRebound": 68,
+        "defRebound": 80,
+        "speed": 92,
+        "agility": 92,
+        "strength": 82,
+        "vertical": 88,
+        "stamina": 98
+      }
+    },
+    {
+      "id": "post-scorer",
+      "label": "Post Scorer",
+      "defaultAttributes": {
+        "closeShot": 78,
+        "drivingLayup": 64,
+        "drivingDunk": 64,
+        "standingDunk": 78,
+        "postControl": 82,
+        "midRange": 68,
+        "threePt": 44,
+        "freeThrow": 66,
+        "passAccuracy": 62,
+        "ballHandle": 54,
+        "speedWithBall": 52,
+        "interiorDefense": 76,
+        "perimeterDefense": 56,
+        "steal": 50,
+        "block": 68,
+        "offRebound": 76,
+        "defRebound": 78,
+        "speed": 68,
+        "agility": 66,
+        "strength": 84,
+        "vertical": 68,
+        "stamina": 88
+      },
+      "caps": {
+        "closeShot": 94,
+        "drivingLayup": 80,
+        "drivingDunk": 80,
+        "standingDunk": 94,
+        "postControl": 97,
+        "midRange": 84,
+        "threePt": 62,
+        "freeThrow": 82,
+        "passAccuracy": 78,
+        "ballHandle": 70,
+        "speedWithBall": 68,
+        "interiorDefense": 92,
+        "perimeterDefense": 72,
+        "steal": 66,
+        "block": 84,
+        "offRebound": 94,
+        "defRebound": 94,
+        "speed": 78,
+        "agility": 76,
+        "strength": 96,
+        "vertical": 82,
+        "stamina": 96
+      }
+    },
+    {
+      "id": "rim-protector",
+      "label": "Rim Protector",
+      "defaultAttributes": {
+        "closeShot": 68,
+        "drivingLayup": 56,
+        "drivingDunk": 58,
+        "standingDunk": 80,
+        "postControl": 68,
+        "midRange": 56,
+        "threePt": 36,
+        "freeThrow": 58,
+        "passAccuracy": 62,
+        "ballHandle": 48,
+        "speedWithBall": 46,
+        "interiorDefense": 86,
+        "perimeterDefense": 54,
+        "steal": 48,
+        "block": 90,
+        "offRebound": 82,
+        "defRebound": 84,
+        "speed": 60,
+        "agility": 58,
+        "strength": 88,
+        "vertical": 74,
+        "stamina": 88
+      },
+      "caps": {
+        "closeShot": 84,
+        "drivingLayup": 72,
+        "drivingDunk": 74,
+        "standingDunk": 96,
+        "postControl": 84,
+        "midRange": 72,
+        "threePt": 54,
+        "freeThrow": 76,
+        "passAccuracy": 76,
+        "ballHandle": 64,
+        "speedWithBall": 62,
+        "interiorDefense": 99,
+        "perimeterDefense": 70,
+        "steal": 64,
+        "block": 99,
+        "offRebound": 98,
+        "defRebound": 98,
+        "speed": 72,
+        "agility": 70,
+        "strength": 98,
+        "vertical": 86,
+        "stamina": 96
+      }
+    },
+    {
+      "id": "3_level_threat_guard",
+      "label": "3-Level Threat (Shot-Creating Creator Variant)",
+      "defaultAttributes": {
+        "closeShot": 60,
+        "drivingLayup": 80,
+        "drivingDunk": 75,
+        "standingDunk": 25,
+        "postControl": 25,
+        "midRange": 88,
+        "threePt": 89,
+        "freeThrow": 71,
+        "passAccuracy": 78,
+        "ballHandle": 86,
+        "speedWithBall": 80,
+        "interiorDefense": 30,
+        "perimeterDefense": 82,
+        "steal": 75,
+        "block": 25,
+        "offRebound": 25,
+        "defRebound": 25,
+        "speed": 86,
+        "agility": 83,
+        "strength": 50,
+        "vertical": 65,
+        "stamina": 95
+      },
+      "caps": {
+        "closeShot": 60,
+        "drivingLayup": 80,
+        "drivingDunk": 75,
+        "standingDunk": 25,
+        "postControl": 25,
+        "midRange": 88,
+        "threePt": 89,
+        "freeThrow": 71,
+        "passAccuracy": 78,
+        "ballHandle": 86,
+        "speedWithBall": 80,
+        "interiorDefense": 30,
+        "perimeterDefense": 82,
+        "steal": 75,
+        "block": 25,
+        "offRebound": 25,
+        "defRebound": 25,
+        "speed": 86,
+        "agility": 83,
+        "strength": 50,
+        "vertical": 65,
+        "stamina": 95
+      }
+    },
+    {
+      "id": "two_way_perimeter_lockdown",
+      "label": "Two-Way Perimeter Lockdown (Wing Lock)",
+      "defaultAttributes": {
+        "closeShot": 50,
+        "drivingLayup": 75,
+        "drivingDunk": 70,
+        "standingDunk": 40,
+        "postControl": 25,
+        "midRange": 72,
+        "threePt": 78,
+        "freeThrow": 65,
+        "passAccuracy": 71,
+        "ballHandle": 70,
+        "speedWithBall": 68,
+        "interiorDefense": 65,
+        "perimeterDefense": 92,
+        "steal": 89,
+        "block": 78,
+        "offRebound": 40,
+        "defRebound": 60,
+        "speed": 82,
+        "agility": 84,
+        "strength": 82,
+        "vertical": 75,
+        "stamina": 99
+      },
+      "caps": {
+        "closeShot": 50,
+        "drivingLayup": 75,
+        "drivingDunk": 70,
+        "standingDunk": 40,
+        "postControl": 25,
+        "midRange": 72,
+        "threePt": 78,
+        "freeThrow": 65,
+        "passAccuracy": 71,
+        "ballHandle": 70,
+        "speedWithBall": 68,
+        "interiorDefense": 65,
+        "perimeterDefense": 92,
+        "steal": 89,
+        "block": 78,
+        "offRebound": 40,
+        "defRebound": 60,
+        "speed": 82,
+        "agility": 84,
+        "strength": 82,
+        "vertical": 75,
+        "stamina": 99
+      }
+    },
+    {
+      "id": "paint_bully_glass_cleaner",
+      "label": "Paint Bully (Inside Glass-Eater Variant)",
+      "defaultAttributes": {
+        "closeShot": 84,
+        "drivingLayup": 55,
+        "drivingDunk": 75,
+        "standingDunk": 90,
+        "postControl": 70,
+        "midRange": 25,
+        "threePt": 25,
+        "freeThrow": 55,
+        "passAccuracy": 70,
+        "ballHandle": 40,
+        "speedWithBall": 35,
+        "interiorDefense": 88,
+        "perimeterDefense": 40,
+        "steal": 35,
+        "block": 92,
+        "offRebound": 88,
+        "defRebound": 94,
+        "speed": 66,
+        "agility": 60,
+        "strength": 95,
+        "vertical": 80,
+        "stamina": 95
+      },
+      "caps": {
+        "closeShot": 84,
+        "drivingLayup": 55,
+        "drivingDunk": 75,
+        "standingDunk": 90,
+        "postControl": 70,
+        "midRange": 25,
+        "threePt": 25,
+        "freeThrow": 55,
+        "passAccuracy": 70,
+        "ballHandle": 40,
+        "speedWithBall": 35,
+        "interiorDefense": 88,
+        "perimeterDefense": 40,
+        "steal": 35,
+        "block": 92,
+        "offRebound": 88,
+        "defRebound": 94,
+        "speed": 66,
+        "agility": 60,
+        "strength": 95,
+        "vertical": 80,
+        "stamina": 95
+      }
+    },
+    {
+      "id": "pass_first_floor_general",
+      "label": "Floor General (Pass-First Playmaker Variant)",
+      "defaultAttributes": {
+        "closeShot": 55,
+        "drivingLayup": 85,
+        "drivingDunk": 35,
+        "standingDunk": 25,
+        "postControl": 25,
+        "midRange": 80,
+        "threePt": 83,
+        "freeThrow": 78,
+        "passAccuracy": 92,
+        "ballHandle": 93,
+        "speedWithBall": 89,
+        "interiorDefense": 25,
+        "perimeterDefense": 75,
+        "steal": 70,
+        "block": 25,
+        "offRebound": 25,
+        "defRebound": 25,
+        "speed": 89,
+        "agility": 88,
+        "strength": 40,
+        "vertical": 55,
+        "stamina": 98
+      },
+      "caps": {
+        "closeShot": 55,
+        "drivingLayup": 85,
+        "drivingDunk": 35,
+        "standingDunk": 25,
+        "postControl": 25,
+        "midRange": 80,
+        "threePt": 83,
+        "freeThrow": 78,
+        "passAccuracy": 92,
+        "ballHandle": 93,
+        "speedWithBall": 89,
+        "interiorDefense": 25,
+        "perimeterDefense": 75,
+        "steal": 70,
+        "block": 25,
+        "offRebound": 25,
+        "defRebound": 25,
+        "speed": 89,
+        "agility": 88,
+        "strength": 40,
+        "vertical": 55,
+        "stamina": 98
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "id": "closeShot",
+      "label": "Close Shot",
+      "min": 25,
+      "max": 99,
+      "category": "finishing"
+    },
+    {
+      "id": "drivingLayup",
+      "label": "Driving Layup",
+      "min": 25,
+      "max": 99,
+      "category": "finishing"
+    },
+    {
+      "id": "drivingDunk",
+      "label": "Driving Dunk",
+      "min": 25,
+      "max": 99,
+      "category": "finishing"
+    },
+    {
+      "id": "standingDunk",
+      "label": "Standing Dunk",
+      "min": 25,
+      "max": 99,
+      "category": "finishing"
+    },
+    {
+      "id": "postControl",
+      "label": "Post Control",
+      "min": 25,
+      "max": 99,
+      "category": "finishing"
+    },
+    {
+      "id": "midRange",
+      "label": "Mid-Range Shot",
+      "min": 25,
+      "max": 99,
+      "category": "shooting"
+    },
+    {
+      "id": "threePt",
+      "label": "3PT Shot",
+      "min": 25,
+      "max": 99,
+      "category": "shooting"
+    },
+    {
+      "id": "freeThrow",
+      "label": "Free Throw",
+      "min": 25,
+      "max": 99,
+      "category": "shooting"
+    },
+    {
+      "id": "passAccuracy",
+      "label": "Pass Accuracy",
+      "min": 25,
+      "max": 99,
+      "category": "playmaking"
+    },
+    {
+      "id": "ballHandle",
+      "label": "Ball Handle",
+      "min": 25,
+      "max": 99,
+      "category": "playmaking"
+    },
+    {
+      "id": "speedWithBall",
+      "label": "Speed w/ Ball",
+      "min": 25,
+      "max": 99,
+      "category": "playmaking"
+    },
+    {
+      "id": "interiorDefense",
+      "label": "Interior Defense",
+      "min": 25,
+      "max": 99,
+      "category": "defense"
+    },
+    {
+      "id": "perimeterDefense",
+      "label": "Perimeter Defense",
+      "min": 25,
+      "max": 99,
+      "category": "defense"
+    },
+    {
+      "id": "steal",
+      "label": "Steal",
+      "min": 25,
+      "max": 99,
+      "category": "defense"
+    },
+    {
+      "id": "block",
+      "label": "Block",
+      "min": 25,
+      "max": 99,
+      "category": "defense"
+    },
+    {
+      "id": "offRebound",
+      "label": "Off. Rebound",
+      "min": 25,
+      "max": 99,
+      "category": "rebounding"
+    },
+    {
+      "id": "defRebound",
+      "label": "Def. Rebound",
+      "min": 25,
+      "max": 99,
+      "category": "rebounding"
+    },
+    {
+      "id": "speed",
+      "label": "Speed",
+      "min": 25,
+      "max": 99,
+      "category": "physical"
+    },
+    {
+      "id": "agility",
+      "label": "Agility",
+      "min": 25,
+      "max": 99,
+      "category": "physical"
+    },
+    {
+      "id": "strength",
+      "label": "Strength",
+      "min": 25,
+      "max": 99,
+      "category": "physical"
+    },
+    {
+      "id": "vertical",
+      "label": "Vertical",
+      "min": 25,
+      "max": 99,
+      "category": "physical"
+    },
+    {
+      "id": "stamina",
+      "label": "Stamina",
+      "min": 25,
+      "max": 99,
+      "category": "physical"
+    }
+  ],
+  "badges": [
+    {
+      "id": "deadeye",
+      "label": "Deadeye",
+      "category": "shooting",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "midRange": 73,
+          "threePt": 73
+        },
+        "silver": {
+          "midRange": 85,
+          "threePt": 85
+        },
+        "gold": {
+          "midRange": 92,
+          "threePt": 92
+        },
+        "hof": {
+          "midRange": 95,
+          "threePt": 95
+        },
+        "legend": {
+          "midRange": 99,
+          "threePt": 99
+        }
+      },
+      "description": "Reduces the impact of a defender's contest on jump shots. Stay confident pulling up with a hand in your face."
+    },
+    {
+      "id": "limitless-range",
+      "label": "Limitless Range",
+      "category": "shooting",
+      "tiers": {
+        "bronze": {
+          "threePt": 83
+        },
+        "silver": {
+          "threePt": 89
+        },
+        "gold": {
+          "threePt": 93
+        },
+        "hof": {
+          "threePt": 96
+        },
+        "legend": {
+          "threePt": 99
+        }
+      },
+      "description": "Extends effective shooting range well beyond the arc. Deep threes become a weapon, not a prayer."
+    },
+    {
+      "id": "mini-marksman",
+      "label": "Mini Marksman",
+      "category": "shooting",
+      "heightMax": 75,
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "midRange": 71,
+          "threePt": 71
+        },
+        "silver": {
+          "midRange": 82,
+          "threePt": 82
+        },
+        "gold": {
+          "midRange": 94,
+          "threePt": 94
+        },
+        "hof": {
+          "midRange": 97,
+          "threePt": 97
+        },
+        "legend": {
+          "midRange": 99,
+          "threePt": 99
+        }
+      },
+      "description": "Shorter players hit a higher percentage on mid-range and three-point attempts, compensating for height disadvantage."
+    },
+    {
+      "id": "set-shot-specialist",
+      "label": "Set Shot Specialist",
+      "category": "shooting",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "midRange": 65,
+          "threePt": 65
+        },
+        "silver": {
+          "midRange": 78,
+          "threePt": 78
+        },
+        "gold": {
+          "midRange": 89,
+          "threePt": 89
+        },
+        "hof": {
+          "midRange": 93,
+          "threePt": 95
+        },
+        "legend": {
+          "midRange": 98,
+          "threePt": 98
+        }
+      },
+      "description": "Boosts accuracy on stationary mid-range and three-point shots — quick-stop pull-ups and catch-and-shoot looks alike."
+    },
+    {
+      "id": "shifty-shooter",
+      "label": "Shifty Shooter",
+      "category": "shooting",
+      "heightMax": 83,
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "midRange": 76,
+          "threePt": 76
+        },
+        "silver": {
+          "midRange": 87,
+          "threePt": 87
+        },
+        "gold": {
+          "midRange": 91,
+          "threePt": 91
+        },
+        "hof": {
+          "midRange": 96,
+          "threePt": 96
+        },
+        "legend": {
+          "midRange": 99,
+          "threePt": 99
+        }
+      },
+      "description": "Improves shooting off hesitations, side-steps, and quick direction changes, making shot creators harder to time."
+    },
+    {
+      "id": "ankle-assassin",
+      "label": "Ankle Assassin",
+      "category": "playmaking",
+      "heightMax": 82,
+      "tiers": {
+        "bronze": {
+          "ballHandle": 75
+        },
+        "silver": {
+          "ballHandle": 86
+        },
+        "gold": {
+          "ballHandle": 93
+        },
+        "hof": {
+          "ballHandle": 95
+        },
+        "legend": {
+          "ballHandle": 98
+        }
+      },
+      "description": "Increases the chance of snapping an opponent's ankles with crossovers and hesitation moves, leaving defenders on the floor."
+    },
+    {
+      "id": "bail-out",
+      "label": "Bail Out",
+      "category": "playmaking",
+      "tiers": {
+        "bronze": {
+          "passAccuracy": 85
+        },
+        "silver": {
+          "passAccuracy": 91
+        },
+        "gold": {
+          "passAccuracy": 94
+        },
+        "hof": {
+          "passAccuracy": 96
+        },
+        "legend": {
+          "passAccuracy": 99
+        }
+      },
+      "description": "Improves the ability to kick the ball out to an open teammate mid-drive or when double-teamed in the post."
+    },
+    {
+      "id": "break-starter",
+      "label": "Break Starter",
+      "category": "playmaking",
+      "tiers": {
+        "bronze": {
+          "passAccuracy": 65
+        },
+        "silver": {
+          "passAccuracy": 75
+        },
+        "gold": {
+          "passAccuracy": 87
+        },
+        "hof": {
+          "passAccuracy": 93
+        },
+        "legend": {
+          "passAccuracy": 98
+        }
+      },
+      "description": "Boosts outlet-pass accuracy and speed on fast breaks, turning defensive rebounds into instant transition buckets."
+    },
+    {
+      "id": "dimer",
+      "label": "Dimer",
+      "category": "playmaking",
+      "tiers": {
+        "bronze": {
+          "passAccuracy": 55
+        },
+        "silver": {
+          "passAccuracy": 71
+        },
+        "gold": {
+          "passAccuracy": 82
+        },
+        "hof": {
+          "passAccuracy": 92
+        },
+        "legend": {
+          "passAccuracy": 98
+        }
+      },
+      "description": "Open teammates receive a shooting boost when passed to in catch-and-shoot positions. Make the pass, get the assist."
+    },
+    {
+      "id": "handles-for-days",
+      "label": "Handles For Days",
+      "category": "playmaking",
+      "heightMax": 84,
+      "tiers": {
+        "bronze": {
+          "ballHandle": 71
+        },
+        "silver": {
+          "ballHandle": 81
+        },
+        "gold": {
+          "ballHandle": 90
+        },
+        "hof": {
+          "ballHandle": 94
+        },
+        "legend": {
+          "ballHandle": 97
+        }
+      },
+      "description": "Reduces stamina drain from dribble moves, letting ball handlers chain crossovers, hesitations, and combos without tiring."
+    },
+    {
+      "id": "lightning-launch",
+      "label": "Lightning Launch",
+      "category": "playmaking",
+      "heightMax": 83,
+      "tiers": {
+        "bronze": {
+          "speedWithBall": 68
+        },
+        "silver": {
+          "speedWithBall": 75
+        },
+        "gold": {
+          "speedWithBall": 86
+        },
+        "hof": {
+          "speedWithBall": 91
+        },
+        "legend": {
+          "speedWithBall": 94
+        }
+      },
+      "description": "Boosts acceleration when exploding off the dribble, making it harder for defenders to stay attached on first steps."
+    },
+    {
+      "id": "strong-handle",
+      "label": "Strong Handle",
+      "category": "playmaking",
+      "heightMax": 83,
+      "tiers": {
+        "bronze": {
+          "ballHandle": 60,
+          "strength": 60
+        },
+        "silver": {
+          "ballHandle": 67,
+          "strength": 65
+        },
+        "gold": {
+          "ballHandle": 73,
+          "strength": 73
+        },
+        "hof": {
+          "ballHandle": 77,
+          "strength": 84
+        },
+        "legend": {
+          "ballHandle": 80,
+          "strength": 93
+        }
+      },
+      "description": "Uses physical strength to protect the ball from poke attempts, especially effective against bigger defenders."
+    },
+    {
+      "id": "unpluckable",
+      "label": "Unpluckable",
+      "category": "playmaking",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "ballHandle": 70,
+          "postControl": 75
+        },
+        "silver": {
+          "ballHandle": 80,
+          "postControl": 86
+        },
+        "gold": {
+          "ballHandle": 92,
+          "postControl": 96
+        },
+        "hof": {
+          "ballHandle": 96
+        },
+        "legend": {
+          "ballHandle": 99
+        }
+      },
+      "description": "Significantly reduces the chance of getting stripped while dribbling in traffic or under defensive pressure."
+    },
+    {
+      "id": "versatile-visionary",
+      "label": "Versatile Visionary",
+      "category": "playmaking",
+      "tiers": {
+        "bronze": {
+          "passAccuracy": 70
+        },
+        "silver": {
+          "passAccuracy": 76
+        },
+        "gold": {
+          "passAccuracy": 84
+        },
+        "hof": {
+          "passAccuracy": 95
+        },
+        "legend": {
+          "passAccuracy": 99
+        }
+      },
+      "description": "Improves accuracy and zip on skip passes, full-court throws, and passes under heavy defensive pressure."
+    },
+    {
+      "id": "aerial-wizard",
+      "label": "Aerial Wizard",
+      "category": "finishing",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "drivingDunk": 64,
+          "standingDunk": 60
+        },
+        "silver": {
+          "drivingDunk": 70,
+          "standingDunk": 75
+        },
+        "gold": {
+          "drivingDunk": 80,
+          "standingDunk": 84
+        },
+        "hof": {
+          "drivingDunk": 89,
+          "standingDunk": 92
+        },
+        "legend": {
+          "drivingDunk": 97,
+          "standingDunk": 98
+        }
+      },
+      "description": "Improves the success rate on alley-oops and flashy dunks, and unlocks additional catch animations in traffic."
+    },
+    {
+      "id": "float-game",
+      "label": "Float Game",
+      "category": "finishing",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "closeShot": 68,
+          "drivingLayup": 65
+        },
+        "silver": {
+          "closeShot": 78,
+          "drivingLayup": 78
+        },
+        "gold": {
+          "closeShot": 86,
+          "drivingLayup": 88
+        },
+        "hof": {
+          "closeShot": 92,
+          "drivingLayup": 95
+        },
+        "legend": {
+          "closeShot": 98,
+          "drivingLayup": 98
+        }
+      },
+      "description": "Boosts the conversion rate on floaters, runners, and tear-drop attempts over outstretched defenders in the paint."
+    },
+    {
+      "id": "hook-specialist",
+      "label": "Hook Specialist",
+      "category": "finishing",
+      "tiers": {
+        "bronze": {
+          "closeShot": 60,
+          "postControl": 61
+        },
+        "silver": {
+          "closeShot": 75,
+          "postControl": 65
+        },
+        "gold": {
+          "closeShot": 87,
+          "postControl": 80
+        },
+        "hof": {
+          "closeShot": 94,
+          "postControl": 90
+        },
+        "legend": {
+          "closeShot": 99,
+          "postControl": 97
+        }
+      },
+      "description": "Improves accuracy and release speed on hook shots from the post, making them nearly unblockable when executed correctly."
+    },
+    {
+      "id": "layup-mixmaster",
+      "label": "Layup Mixmaster",
+      "category": "finishing",
+      "heightMax": 83,
+      "tiers": {
+        "bronze": {
+          "drivingLayup": 75
+        },
+        "silver": {
+          "drivingLayup": 85
+        },
+        "gold": {
+          "drivingLayup": 93
+        },
+        "hof": {
+          "drivingLayup": 97
+        },
+        "legend": {
+          "drivingLayup": 99
+        }
+      },
+      "description": "Unlocks and improves a wider variety of layup packages, letting guards and wings finish with creative touch in the lane."
+    },
+    {
+      "id": "paint-prodigy",
+      "label": "Paint Prodigy",
+      "category": "finishing",
+      "heightMin": 75,
+      "tiers": {
+        "bronze": {
+          "closeShot": 73
+        },
+        "silver": {
+          "closeShot": 84
+        },
+        "gold": {
+          "closeShot": 92
+        },
+        "hof": {
+          "closeShot": 96
+        },
+        "legend": {
+          "closeShot": 99
+        }
+      },
+      "description": "Boosts finishing ability for bigger players close to the basket, especially on power layups and drop steps."
+    },
+    {
+      "id": "physical-finisher",
+      "label": "Physical Finisher",
+      "category": "finishing",
+      "tiers": {
+        "bronze": {
+          "strength": 60,
+          "drivingLayup": 70
+        },
+        "silver": {
+          "strength": 67,
+          "drivingLayup": 80
+        },
+        "gold": {
+          "strength": 75,
+          "drivingLayup": 90
+        },
+        "hof": {
+          "strength": 83,
+          "drivingLayup": 96
+        },
+        "legend": {
+          "strength": 97,
+          "drivingLayup": 97
+        }
+      },
+      "description": "Increases contact dunk attempts and conversion rate when driving through traffic. Punish defenders who stand in the way."
+    },
+    {
+      "id": "post-fade-phenom",
+      "label": "Post Fade Phenom",
+      "category": "finishing",
+      "tiers": {
+        "bronze": {
+          "postControl": 60,
+          "midRange": 61
+        },
+        "silver": {
+          "postControl": 70,
+          "midRange": 71
+        },
+        "gold": {
+          "postControl": 79,
+          "midRange": 80
+        },
+        "hof": {
+          "postControl": 84,
+          "midRange": 90
+        },
+        "legend": {
+          "postControl": 90,
+          "midRange": 94
+        }
+      },
+      "description": "Improves accuracy on post fadeaway jumpers and step-back moves from the mid-range area."
+    },
+    {
+      "id": "post-powerhouse",
+      "label": "Post Powerhouse",
+      "category": "finishing",
+      "heightMin": 76,
+      "tiers": {
+        "bronze": {
+          "postControl": 64,
+          "strength": 70
+        },
+        "silver": {
+          "postControl": 75,
+          "strength": 79
+        },
+        "gold": {
+          "postControl": 85,
+          "strength": 86
+        },
+        "hof": {
+          "postControl": 93,
+          "strength": 95
+        },
+        "legend": {
+          "postControl": 98,
+          "strength": 96
+        }
+      },
+      "description": "Allows post scorers to power through defenders and drop step with authority, making it hard to front or back them down."
+    },
+    {
+      "id": "post-up-poet",
+      "label": "Post-Up Poet",
+      "category": "finishing",
+      "heightMin": 72,
+      "tiers": {
+        "bronze": {
+          "postControl": 67
+        },
+        "silver": {
+          "postControl": 77
+        },
+        "gold": {
+          "postControl": 87
+        },
+        "hof": {
+          "postControl": 95
+        },
+        "legend": {
+          "postControl": 99
+        }
+      },
+      "description": "Overall boost to post-game efficiency — better footwork, stronger finishes, and improved hook and drop-step animations."
+    },
+    {
+      "id": "posterizer",
+      "label": "Posterizer",
+      "category": "finishing",
+      "tiers": {
+        "bronze": {
+          "drivingDunk": 73,
+          "vertical": 65
+        },
+        "silver": {
+          "drivingDunk": 87,
+          "vertical": 75
+        },
+        "gold": {
+          "drivingDunk": 93,
+          "vertical": 80
+        },
+        "hof": {
+          "drivingDunk": 96,
+          "vertical": 85
+        },
+        "legend": {
+          "drivingDunk": 99,
+          "vertical": 90
+        }
+      },
+      "description": "Increases the chance of throwing down a powerful dunk over a defender, turning a basket into a highlight and a foul call."
+    },
+    {
+      "id": "rise-up",
+      "label": "Rise Up",
+      "category": "finishing",
+      "heightMin": 78,
+      "tiers": {
+        "bronze": {
+          "standingDunk": 72,
+          "vertical": 60
+        },
+        "silver": {
+          "standingDunk": 81,
+          "vertical": 62
+        },
+        "gold": {
+          "standingDunk": 90,
+          "vertical": 66
+        },
+        "hof": {
+          "standingDunk": 95,
+          "vertical": 69
+        },
+        "legend": {
+          "standingDunk": 99,
+          "vertical": 71
+        }
+      },
+      "description": "Improves putback dunks and standing alley-oop catches near the rim. Bigs who crash the glass get rewarded."
+    },
+    {
+      "id": "challenger",
+      "label": "Challenger",
+      "category": "defense",
+      "heightMax": 83,
+      "tiers": {
+        "bronze": {
+          "perimeterDefense": 71
+        },
+        "silver": {
+          "perimeterDefense": 82
+        },
+        "gold": {
+          "perimeterDefense": 92
+        },
+        "hof": {
+          "perimeterDefense": 95
+        },
+        "legend": {
+          "perimeterDefense": 99
+        }
+      },
+      "description": "Boosts the effectiveness of timed shot contests on jump shots, making perimeter defenders a real threat to shooters."
+    },
+    {
+      "id": "glove",
+      "label": "Glove",
+      "category": "defense",
+      "heightMax": 84,
+      "tiers": {
+        "bronze": {
+          "steal": 67
+        },
+        "silver": {
+          "steal": 79
+        },
+        "gold": {
+          "steal": 91
+        },
+        "hof": {
+          "steal": 96
+        },
+        "legend": {
+          "steal": 99
+        }
+      },
+      "description": "Improves the ability to poke or swipe the ball away from ball handlers. Active hands create turnovers."
+    },
+    {
+      "id": "high-flying-denier",
+      "label": "High-Flying Denier",
+      "category": "defense",
+      "heightMin": 75,
+      "tiers": {
+        "bronze": {
+          "block": 68,
+          "vertical": 60
+        },
+        "silver": {
+          "block": 78,
+          "vertical": 74
+        },
+        "gold": {
+          "block": 88,
+          "vertical": 80
+        },
+        "hof": {
+          "block": 92,
+          "vertical": 83
+        },
+        "legend": {
+          "block": 99,
+          "vertical": 85
+        }
+      },
+      "description": "Improves shot blocking on athletic rim protection attempts, contesting lobs and drives with vertical presence."
+    },
+    {
+      "id": "immovable-enforcer",
+      "label": "Immovable Enforcer",
+      "category": "defense",
+      "tiers": {
+        "bronze": {
+          "perimeterDefense": 62,
+          "strength": 71
+        },
+        "silver": {
+          "perimeterDefense": 72,
+          "strength": 82
+        },
+        "gold": {
+          "perimeterDefense": 84,
+          "strength": 85
+        },
+        "hof": {
+          "perimeterDefense": 89,
+          "strength": 91
+        },
+        "legend": {
+          "perimeterDefense": 94,
+          "strength": 92
+        }
+      },
+      "description": "Allows defenders to absorb physical contact and hold ground against driving ball handlers, reducing easy buckets."
+    },
+    {
+      "id": "interceptor",
+      "label": "Interceptor",
+      "category": "defense",
+      "tiers": {
+        "bronze": {
+          "steal": 60
+        },
+        "silver": {
+          "steal": 73
+        },
+        "gold": {
+          "steal": 85
+        },
+        "hof": {
+          "steal": 94
+        },
+        "legend": {
+          "steal": 98
+        }
+      },
+      "description": "Increases the chance of jumping passing lanes and picking off passes — great for players who read the game."
+    },
+    {
+      "id": "off-ball-pest",
+      "label": "Off-Ball Pest",
+      "category": "defense",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "interiorDefense": 69,
+          "perimeterDefense": 58
+        },
+        "silver": {
+          "interiorDefense": 76,
+          "perimeterDefense": 68
+        },
+        "gold": {
+          "interiorDefense": 85,
+          "perimeterDefense": 80
+        },
+        "hof": {
+          "interiorDefense": 94,
+          "perimeterDefense": 87
+        },
+        "legend": {
+          "interiorDefense": 97,
+          "perimeterDefense": 98
+        }
+      },
+      "description": "Improves ability to disrupt off-ball movement, deny cuts, and make life difficult for opponents without the ball."
+    },
+    {
+      "id": "on-ball-menace",
+      "label": "On-Ball Menace",
+      "category": "defense",
+      "heightMax": 81,
+      "tiers": {
+        "bronze": {
+          "perimeterDefense": 74,
+          "agility": 70
+        },
+        "silver": {
+          "perimeterDefense": 85,
+          "agility": 76
+        },
+        "gold": {
+          "perimeterDefense": 91,
+          "agility": 80
+        },
+        "hof": {
+          "perimeterDefense": 96,
+          "agility": 84
+        },
+        "legend": {
+          "perimeterDefense": 99,
+          "agility": 86
+        }
+      },
+      "description": "Boosts lateral quickness and defensive positioning when guarding the ball handler, making it harder to get by."
+    },
+    {
+      "id": "paint-patroller",
+      "label": "Paint Patroller",
+      "category": "defense",
+      "heightMin": 78,
+      "tiers": {
+        "bronze": {
+          "interiorDefense": 60,
+          "block": 74
+        },
+        "silver": {
+          "interiorDefense": 70,
+          "block": 84
+        },
+        "gold": {
+          "interiorDefense": 77,
+          "block": 93
+        },
+        "hof": {
+          "interiorDefense": 84,
+          "block": 97
+        },
+        "legend": {
+          "interiorDefense": 89,
+          "block": 99
+        }
+      },
+      "description": "Protects the paint with improved weak-side help-defense blocks and better timing on shot contests near the rim."
+    },
+    {
+      "id": "pick-dodger",
+      "label": "Pick Dodger",
+      "category": "defense",
+      "heightMax": 82,
+      "tiers": {
+        "bronze": {
+          "perimeterDefense": 73,
+          "agility": 71
+        },
+        "silver": {
+          "perimeterDefense": 83,
+          "agility": 75
+        },
+        "gold": {
+          "perimeterDefense": 90,
+          "agility": 79
+        },
+        "hof": {
+          "perimeterDefense": 97,
+          "agility": 85
+        },
+        "legend": {
+          "perimeterDefense": 99,
+          "agility": 92
+        }
+      },
+      "description": "Reduces the impact of screens and improves the ability to fight through picks cleanly to stay on the ball handler."
+    },
+    {
+      "id": "post-lockdown",
+      "label": "Post Lockdown",
+      "category": "defense",
+      "heightMin": 77,
+      "tiers": {
+        "bronze": {
+          "interiorDefense": 74,
+          "strength": 70
+        },
+        "silver": {
+          "interiorDefense": 82,
+          "strength": 78
+        },
+        "gold": {
+          "interiorDefense": 88,
+          "strength": 84
+        },
+        "hof": {
+          "interiorDefense": 93,
+          "strength": 92
+        },
+        "legend": {
+          "interiorDefense": 99,
+          "strength": 97
+        }
+      },
+      "description": "Strengthens defensive ability in the post, reducing the effectiveness of drop steps, hooks, and spins against you."
+    },
+    {
+      "id": "boxout-beast",
+      "label": "Boxout Beast",
+      "category": "rebounding",
+      "heightMin": 75,
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "offRebound": 55,
+          "defRebound": 55
+        },
+        "silver": {
+          "offRebound": 70,
+          "defRebound": 70
+        },
+        "gold": {
+          "offRebound": 85,
+          "defRebound": 85
+        },
+        "hof": {
+          "offRebound": 94,
+          "defRebound": 94
+        },
+        "legend": {
+          "offRebound": 98,
+          "defRebound": 98
+        }
+      },
+      "description": "Establishes stronger rebounding position by boxing out more effectively, preventing opponents from getting easy boards."
+    },
+    {
+      "id": "rebound-chaser",
+      "label": "Rebound Chaser",
+      "category": "rebounding",
+      "requirementLogic": "OR",
+      "tiers": {
+        "bronze": {
+          "offRebound": 60,
+          "defRebound": 60
+        },
+        "silver": {
+          "offRebound": 80,
+          "defRebound": 80
+        },
+        "gold": {
+          "offRebound": 92,
+          "defRebound": 92
+        },
+        "hof": {
+          "offRebound": 96,
+          "defRebound": 96
+        },
+        "legend": {
+          "offRebound": 99,
+          "defRebound": 99
+        }
+      },
+      "description": "Improves the ability to anticipate missed shots and track down rebounds outside the paint — great for athletic bigs."
+    },
+    {
+      "id": "brick-wall",
+      "label": "Brick Wall",
+      "category": "general",
+      "heightMin": 77,
+      "tiers": {
+        "bronze": {
+          "strength": 72
+        },
+        "silver": {
+          "strength": 83
+        },
+        "gold": {
+          "strength": 91
+        },
+        "hof": {
+          "strength": 95
+        },
+        "legend": {
+          "strength": 99
+        }
+      },
+      "description": "Sets harder, more effective screens that knock defenders off-balance and create clean separation for teammates."
+    },
+    {
+      "id": "pogo-stick",
+      "label": "Pogo Stick",
+      "category": "general",
+      "heightMin": 76,
+      "tiers": {
+        "bronze": {
+          "vertical": 63
+        },
+        "silver": {
+          "vertical": 70
+        },
+        "gold": {
+          "vertical": 77
+        },
+        "hof": {
+          "vertical": 83
+        },
+        "legend": {
+          "vertical": 88
+        }
+      },
+      "description": "Improves the speed at which a player gets back off the ground after landing, allowing for quicker follow-up jumps."
+    },
+    {
+      "id": "slippery-off-ball",
+      "label": "Slippery Off-Ball",
+      "category": "general",
+      "heightMax": 81,
+      "tiers": {
+        "bronze": {
+          "speed": 57,
+          "agility": 57
+        },
+        "silver": {
+          "speed": 73,
+          "agility": 65
+        },
+        "gold": {
+          "speed": 85,
+          "agility": 77
+        },
+        "hof": {
+          "speed": 92,
+          "agility": 88
+        },
+        "legend": {
+          "speed": 99,
+          "agility": 96
+        }
+      },
+      "description": "Improves the ability to shake defenders on cuts, curls, and off-ball movement, creating open looks without the ball."
+    }
+  ],
+  "capBreakers": {
+    "maxSpecializationBreakers": 2,
+    "specializationBreakers": [
+      {
+        "id": "spec-finishing",
+        "label": "Finishing specialization",
+        "attributeId": "drivingDunk",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 6
+          },
+          {
+            "maxBase": 85,
+            "points": 4
+          },
+          {
+            "maxBase": 99,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "spec-shooting",
+        "label": "Shooting specialization",
+        "attributeId": "threePt",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 6
+          },
+          {
+            "maxBase": 85,
+            "points": 4
+          },
+          {
+            "maxBase": 99,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "spec-playmaking",
+        "label": "Playmaking specialization",
+        "attributeId": "ballHandle",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 6
+          },
+          {
+            "maxBase": 85,
+            "points": 4
+          },
+          {
+            "maxBase": 99,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "spec-defense",
+        "label": "Defense specialization",
+        "attributeId": "perimeterDefense",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 6
+          },
+          {
+            "maxBase": 85,
+            "points": 4
+          },
+          {
+            "maxBase": 99,
+            "points": 2
+          }
+        ]
+      },
+      {
+        "id": "spec-rebounding",
+        "label": "Rebounding specialization",
+        "attributeId": "defRebound",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 6
+          },
+          {
+            "maxBase": 85,
+            "points": 4
+          },
+          {
+            "maxBase": 99,
+            "points": 2
+          }
+        ]
+      }
+    ],
+    "attributeBreakers": [
+      {
+        "id": "cb-speed",
+        "label": "Speed",
+        "attributeId": "speed",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-agility",
+        "label": "Agility",
+        "attributeId": "agility",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-three",
+        "label": "3PT",
+        "attributeId": "threePt",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-mid",
+        "label": "Mid-Range",
+        "attributeId": "midRange",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-ball-handle",
+        "label": "Ball Handle",
+        "attributeId": "ballHandle",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-pass",
+        "label": "Pass Acc.",
+        "attributeId": "passAccuracy",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-driving-dunk",
+        "label": "Drv. Dunk",
+        "attributeId": "drivingDunk",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-standing-dunk",
+        "label": "Std. Dunk",
+        "attributeId": "standingDunk",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-close-shot",
+        "label": "Close Shot",
+        "attributeId": "closeShot",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-perimeter-d",
+        "label": "Per. Def.",
+        "attributeId": "perimeterDefense",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-steal",
+        "label": "Steal",
+        "attributeId": "steal",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-block",
+        "label": "Block",
+        "attributeId": "block",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-interior-d",
+        "label": "Int. Def.",
+        "attributeId": "interiorDefense",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-rebound",
+        "label": "Rebound",
+        "attributeId": "defRebound",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-strength",
+        "label": "Strength",
+        "attributeId": "strength",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      },
+      {
+        "id": "cb-vertical",
+        "label": "Vertical",
+        "attributeId": "vertical",
+        "pointsByBase": [
+          {
+            "maxBase": 70,
+            "points": 5
+          },
+          {
+            "maxBase": 85,
+            "points": 3
+          },
+          {
+            "maxBase": 99,
+            "points": 1
+          }
+        ]
+      }
+    ]
+  },
+  "appearancePresets": [
+    {
+      "id": "preset-1",
+      "label": "Preset 1"
+    },
+    {
+      "id": "preset-2",
+      "label": "Preset 2"
+    }
+  ],
+  "skinTones": [
+    {
+      "id": "skin-1",
+      "label": "Tone 1"
+    },
+    {
+      "id": "skin-2",
+      "label": "Tone 2"
+    },
+    {
+      "id": "skin-3",
+      "label": "Tone 3"
+    }
+  ],
+  "hair": [
+    {
+      "id": "hair-1",
+      "label": "Short"
+    },
+    {
+      "id": "hair-2",
+      "label": "Buzz"
+    },
+    {
+      "id": "hair-3",
+      "label": "Medium"
+    }
+  ]
 }

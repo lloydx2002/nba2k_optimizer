@@ -5,6 +5,7 @@
 	"type": "module",
 	"scripts": {
 		"preinstall": "node scripts/preinstall-check-deps-age.mjs",
+		"import:external": "node scripts/import_external_archetypes.mjs",
 		"dev": "vite dev",
 		"build": "vite build",
 		"preview": "vite preview",
